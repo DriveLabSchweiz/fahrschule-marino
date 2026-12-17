@@ -1,4 +1,5 @@
 ---
+import { bookingUrl } from '@data/booking';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Hero from '@components/Hero.astro';
 import CTASection from '@components/CTASection.astro';
@@ -76,15 +77,15 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: company.url },
-    { '@type': 'ListItem', position: 2, name: 'Leistungen', item: `${company.url}/leistungen` },
-    { '@type': 'ListItem', position: 3, name: 'Nothelferkurs', item: `${company.url}/nothelferkurs` },
+    { '@type': 'ListItem', position: 2, name: 'Leistungen', item: `${company.url}/leistungen/` },
+    { '@type': 'ListItem', position: 3, name: 'Nothelferkurs', item: `${company.url}/nothelferkurs/` },
   ],
 };
 ---
 
 <BaseLayout
   title="Nothelferkurs | Fahrschule Antonio Marino"
-  description="Nothelferkurs (Nothilfekurs) bei der Fahrschule Antonio Marino. 10 Stunden Pflichtkurs für den Führerausweis. Zertifiziert, praxisnah, in kleinen Gruppen – jetzt anfragen!"
+  description="Nothelferkurs für den Führerausweis: 10 Stunden Nothilfe und praktische Übungen. Erfahre mehr über Ablauf und Anmeldung bei der Fahrschule Antonio Marino."
   schema={[courseSchema, breadcrumbSchema]}
 >
   <Hero
@@ -117,7 +118,7 @@ const breadcrumbSchema = {
           </p>
 
           <div class="intro-actions" data-anim="fade-up" data-anim-delay="0.28">
-            <a href="/kontakt" class="btn btn-primary btn-lg btn-magnetic">
+            <a href={bookingUrl(Astro.url.pathname)} class="btn btn-primary btn-lg btn-magnetic">
               Kursplatz anfragen
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
@@ -235,7 +236,7 @@ const breadcrumbSchema = {
             schweizweit anerkannten Bestätigung. Frag jetzt unverbindlich an.
           </p>
           <div class="price-actions">
-            <a href="/kontakt" class="btn btn-cta btn-lg btn-magnetic">
+            <a href={bookingUrl(Astro.url.pathname)} class="btn btn-cta btn-lg btn-magnetic">
               Jetzt anfragen
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>

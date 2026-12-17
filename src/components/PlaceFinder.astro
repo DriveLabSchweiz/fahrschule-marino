@@ -1,0 +1,73 @@
+---
+import { allLocations } from '@data/site';
+import Arrow from './Arrow.astro';
+const choices = [...allLocations].sort((a,b) => a.name.localeCompare(b.name, 'de-CH'));
+---
+<search class="finder" id="ort-suchen" hidden>
+  <form role="search">
+    <label for="ort">Wo möchtest du fahren?</label>
+    <div class="field">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input id="ort" type="search" autocomplete="off" placeholder="Ort oder PLZ" aria-controls="treffpunkte" />
+      <button aria-label="Ort suchen" type="submit"><Arrow angle={0} /></button>
+    </div>
+  </form>
+  <p role="status"></p>
+  <ul id="treffpunkte" hidden>
+    {choices.map(({name, address, slug, canton}) => (
+      <li data-name={name + ' ' + slug + ' ' + address.zip + ' ' + canton}>
+        <a href={'/fahrschule-' + slug + '/'}><span>{address.zip} {name}</span><Arrow size={16} /></a>
+      </li>
+    ))}
+  </ul>
+</search>
+
+<script>
+  const finder = document.querySelector<HTMLElement>('.finder')!;
+  const field = finder.querySelector('input')!;
+  const status = finder.querySelector('p')!;
+  const list = finder.querySelector('ul')!;
+  const rows = [...list.querySelectorAll('li')];
+  const clean = (s: string) => s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/([aou])e/g, '$1').replaceAll('-', ' ');
+  function search(showAll = false) {
+    const query = clean(field.value);
+    list.hidden = !showAll && !query;
+    const found = rows.filter(row => {
+      const name = clean(row.dataset.name!);
+      row.hidden = !query.split(/\s+/).every(part => name.includes(part));
+      return !row.hidden;
+    });
+    status.textContent = list.hidden ? '' : found.length
+      ? found.length + (found.length === 1 ? ' Ort gefunden' : ' Orte gefunden')
+      : 'Kein Treffer. Probiere einen Nachbarort oder frag Antonio nach einem Treffpunkt.';
+    return found;
+  }
+  field.addEventListener('input', () => search());
+  finder.querySelector('form')!.addEventListener('submit', e => {
+    e.preventDefault();
+    const found = search(true);
+    const link = found[0]?.querySelector('a');
+    if (found.length === 1) link?.click();
+    else if (found.length) link?.focus();
+    else field.focus();
+  });
+  finder.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { field.value = ''; search(); field.focus(); }
+  });
+  finder.hidden = false;
+  search();
+</script>
+<style>
+  .finder { max-width: 620px; }
+  label { display: block; margin-bottom: .8rem; font-weight: 600; }
+  .field { display: flex; align-items: center; gap: 14px; border-radius: 40px; background: white; color: var(--ink); padding: 7px 7px 7px 20px; border: 1px solid #16161650; }
+  .field:focus-within { outline: 2px solid var(--ink); outline-offset: 2px; }
+  input { background: transparent; flex: 1; min-width: 0; border: 0; outline: 0; }
+  button { border-radius: 50%; background: var(--c-cta); display: grid; place-items: center; width: 44px; height: 44px; color: white; }
+  button:hover { background: var(--ink); }
+  p:not(:empty) { padding: 1.2rem 0 .5rem; }
+  ul { max-height: min(340px, 48svh); overflow-y: auto; }
+  a { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--c-border); padding: .8rem .4rem; }
+  a:focus-visible { outline-offset: -2px; }
+  a:hover { color: var(--c-accent); }
+</style>

@@ -1,10 +1,11 @@
 ---
+import { responsiveImage } from '@data/images';
 import { company, footerNav, physicalLocations } from '@data/site';
 const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
-  <div class="footer-glow" aria-hidden="true"></div>
+
   <div class="road-line footer-road" aria-hidden="true"></div>
   <div class="container">
     <div class="footer-grid">
@@ -12,21 +13,16 @@ const year = new Date().getFullYear();
       <div class="footer-brand reveal" data-anim="fade-up">
         <a href="/" class="footer-logo" aria-label={`${company.name} — Startseite`}>
           <img
-            src="/logo-marino-emblem.png"
+            {...await responsiveImage('/logo-marino-emblem.png', '56px', [56, 112, 168])}
             alt={company.name}
             class="footer-emblem"
-            width="48"
-            height="37"
             loading="lazy"
             decoding="async"
           />
-          <span class="footer-wordmark">
-            <span class="footer-line-1">Fahrschule</span>
-            <span class="footer-line-2">Antonio Marino</span>
-          </span>
+          <img class="original-logo" {...await responsiveImage('/logo.png', '166px', [166,332,498])} alt={company.name + ' Logo'} loading="lazy" decoding="async" />
         </a>
         <p class="footer-tagline">
-          Dein Weg zum Führerschein — seit {company.established}.
+          Dein Weg zum Führerschein seit {company.established}.
           Persönlich, mehrsprachig und mit Spass an 6 Standorten in der Region.
         </p>
         <div class="footer-social">
@@ -45,10 +41,8 @@ const year = new Date().getFullYear();
           rel="noopener"
         >
           <img
-            src="/drivelab-partner.jpg"
+            {...await responsiveImage('/drivelab-partner.jpg', '176px', [176, 352, 528])}
             alt={`Offizieller ${company.partner}-Partner`}
-            width="176"
-            height="50"
             loading="lazy"
             decoding="async"
           />
@@ -58,7 +52,7 @@ const year = new Date().getFullYear();
 
       <!-- Services -->
       <div class="footer-col reveal" data-anim="fade-up" data-anim-delay="0.06">
-        <h4 class="footer-heading">Leistungen</h4>
+        <h2 class="footer-heading">Leistungen</h2>
         <ul>
           {footerNav.leistungen.map(item => (
             <li><a href={item.href}>{item.label}</a></li>
@@ -68,18 +62,18 @@ const year = new Date().getFullYear();
 
       <!-- Locations -->
       <div class="footer-col reveal" data-anim="fade-up" data-anim-delay="0.12">
-        <h4 class="footer-heading">Standorte</h4>
+        <h2 class="footer-heading">Standorte</h2>
         <ul>
           {physicalLocations.map(loc => (
-            <li><a href={`/fahrschule-${loc.slug}`}>{loc.name}</a></li>
+            <li><a href={`/fahrschule-${loc.slug}/`}>{loc.name}</a></li>
           ))}
-          <li><a href="/standorte" class="footer-link-all">Alle Standorte →</a></li>
+          <li><a href="/standorte/" class="footer-link-all">Alle Standorte →</a></li>
         </ul>
       </div>
 
       <!-- Contact + Legal -->
       <div class="footer-col reveal" data-anim="fade-up" data-anim-delay="0.18">
-        <h4 class="footer-heading">Kontakt</h4>
+        <h2 class="footer-heading">Kontakt</h2>
         <ul class="footer-contact">
           <li>
             <a href={`tel:${company.phone.replace(/\s/g, '')}`} class="footer-contact-link">
@@ -98,7 +92,7 @@ const year = new Date().getFullYear();
             </a>
           </li>
         </ul>
-        <h4 class="footer-heading" style="margin-top: var(--sp-5);">Rechtliches</h4>
+        <h2 class="footer-heading" style="margin-top: var(--sp-5);">Rechtliches</h2>
         <ul>
           {footerNav.rechtliches.map(item => (
             <li><a href={item.href}>{item.label}</a></li>
@@ -120,246 +114,25 @@ const year = new Date().getFullYear();
 </footer>
 
 <style>
-.site-footer {
-  position: relative;
-  background: var(--c-bg-elevated);
-  border-top: 1px solid var(--c-border);
-  padding-top: var(--sp-12);
-  padding-bottom: var(--sp-6);
-  overflow: hidden;
-}
-
-.footer-glow {
-  position: absolute;
-  top: -120px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 640px;
-  max-width: 90vw;
-  height: 240px;
-  background: radial-gradient(ellipse at center, var(--c-accent-glow), transparent 70%);
-  opacity: 0.55;
-  pointer-events: none;
-}
-
-/* Thin gold dashed road across the very top of the footer */
-.footer-road {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  opacity: 0.5;
-}
-
-.footer-grid {
-  position: relative;
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.5fr;
-  gap: var(--sp-8);
-  margin-bottom: var(--sp-10);
-}
-
-/* ── Brand lockup ── */
-.footer-logo {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-3);
-  margin-bottom: var(--sp-4);
-  line-height: 1;
-}
-
-.footer-emblem {
-  width: 48px;
-  height: 37px;
-  object-fit: contain;
-  display: block;
-  filter: drop-shadow(0 0 16px rgba(255, 174, 53, 0.28));
-  transition: transform var(--t-base), filter var(--t-base);
-}
-
-.footer-logo:hover .footer-emblem {
-  transform: scale(1.05) rotate(-1deg);
-  filter: drop-shadow(0 0 22px rgba(255, 174, 53, 0.45));
-}
-
-.footer-wordmark {
-  display: flex;
-  flex-direction: column;
-  font-family: var(--font-display);
-}
-
-.footer-line-1 {
-  font-size: 0.62rem;
-  font-weight: var(--fw-semibold);
-  text-transform: uppercase;
-  letter-spacing: 0.22em;
-  color: var(--c-text-muted);
-  line-height: 1;
-  margin-bottom: 3px;
-}
-
-.footer-line-2 {
-  font-size: var(--fs-lg);
-  font-weight: var(--fw-extrabold);
-  letter-spacing: -0.02em;
-  line-height: 1;
-  background: var(--grad-accent);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.footer-tagline {
-  color: var(--c-text-muted);
-  font-size: var(--fs-sm);
-  line-height: var(--lh-relaxed);
-  max-width: 340px;
-  margin-bottom: var(--sp-5);
-}
-
-.footer-social {
-  display: flex;
-  gap: var(--sp-3);
-  margin-bottom: var(--sp-5);
-}
-
-.footer-social a {
-  width: 40px; height: 40px;
-  display: flex; align-items: center; justify-content: center;
-  background: var(--c-surface);
-  border: 1px solid var(--c-border);
-  border-radius: var(--r-md);
-  color: var(--c-text-muted);
-  transition: background var(--t-fast), color var(--t-fast), transform var(--t-fast), box-shadow var(--t-fast), border-color var(--t-fast);
-}
-
-.footer-social a:hover {
-  background: var(--grad-accent);
-  border-color: transparent;
-  color: var(--c-bg);
-  transform: translateY(-3px);
-  box-shadow: var(--sh-glow);
-}
-
-/* DriveLab-Partner logo (links to the DriveLab profile) */
-.footer-partner {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-3);
-  margin-top: var(--sp-2);
-  text-decoration: none;
-}
-.footer-partner img {
-  display: block;
-  height: 34px;
-  width: auto;
-  background: #fff;
-  padding: 7px 11px;
-  border-radius: var(--r-md);
-  box-shadow: var(--sh-md);
-  transition: transform var(--t-base), box-shadow var(--t-base);
-}
-.footer-partner:hover img {
-  transform: translateY(-2px);
-  box-shadow: var(--sh-lg), 0 0 0 1px var(--c-border-gold);
-}
-.footer-partner-note {
-  font-size: var(--fs-xs);
-  color: var(--c-text-dim);
-  white-space: nowrap;
-}
-@media (max-width: 480px) {
-  .footer-partner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--sp-2);
-  }
-}
-
-/* ── Columns ── */
-.footer-heading {
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-semibold);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--c-accent);
-  margin-bottom: var(--sp-4);
-}
-
-.footer-col ul {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-3);
-}
-
-.footer-col a {
-  font-size: var(--fs-sm);
-  color: var(--c-text-muted);
-  transition: color var(--t-fast), padding-left var(--t-fast);
-}
-
-.footer-col a:hover {
-  color: var(--c-accent);
-  padding-left: 4px;
-}
-
-.footer-link-all {
-  color: var(--c-text) !important;
-  font-weight: var(--fw-medium);
-}
-
-.footer-contact-link {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-2);
-}
-
-.footer-contact-link svg {
-  color: var(--c-accent);
-  flex-shrink: 0;
-}
-
-/* ── Bottom bar ── */
-.footer-bottom {
-  position: relative;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: var(--sp-3);
-  padding-top: var(--sp-6);
-  border-top: 1px solid var(--c-border);
-  font-size: var(--fs-xs);
-  color: var(--c-text-dim);
-}
-
-.footer-langs {
-  display: inline-flex;
-  align-items: center;
-}
-
-@media (max-width: 768px) {
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: var(--sp-6);
-  }
-  .footer-brand {
-    grid-column: 1 / -1;
-  }
-  .footer-bottom {
-    flex-direction: column;
-    gap: var(--sp-2);
-    text-align: center;
-  }
-}
-
-@media (max-width: 480px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .footer-logo:hover .footer-emblem,
-  .footer-social a:hover { transform: none; }
-}
+  .site-footer { background: var(--ink); color: #faf9f6; padding-block: clamp(3rem,6vw,6rem) 2rem; position: relative; overflow-wrap: anywhere; }
+  .footer-road { position: absolute; top: 0; height: 3px; width: 100%; background: repeating-linear-gradient(90deg,#fff3 0 58px,transparent 58px 95px); }
+  .footer-grid { display: grid; grid-template-columns: 1.6fr 1.15fr .85fr 1.15fr; gap: clamp(2rem,4vw,4.5rem); padding-bottom: 3.5rem; }
+  .footer-logo, .footer-social, .footer-contact-link, .footer-bottom, .footer-langs { display: flex; align-items: center; gap: 12px; }
+  .original-logo { width: min(162px,67%); filter: brightness(0) invert(1); }
+  .footer-emblem { width: 50px; }
+  .footer-tagline { font-size: .93rem; margin: 20px 0; max-width: 35ch; color: #c9c8c6; }
+  .footer-social a { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid #fff6; border-radius: 50%; }
+  .footer-social a:hover { background: var(--c-cta); border-color: transparent; }
+  .footer-partner { display: inline-block; margin-top: 24px; }
+  .footer-partner img { width: 128px; background: white; padding: 6px; border-radius: 4px; }
+  .footer-partner-note { font-size: .76rem; color: #c9c8c6; }
+  .footer-heading { font: 600 .78rem var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: #ff816e; margin: 5px 0 20px; }
+  .footer-col li + li { margin-top: .75rem; }
+  .footer-col a { font-size: .9rem; }
+  .footer-col a:hover { text-decoration: underline; text-underline-offset: 5px; }
+  .footer-contact svg { flex-shrink: 0; }
+  .footer-bottom { justify-content: space-between; font-size: .79rem; padding-top: 2rem; border-top: 1px solid #fff3; color: #c9c8c6; }
+  .footer-langs svg { flex: none; }
+  @media (max-width: 1100px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-bottom { flex-direction: column; align-items: flex-start; } }
+  @media (max-width: 570px) { .footer-grid { grid-template-columns: 1fr; } .footer-col ul { display: flex; flex-wrap: wrap; gap: 14px 20px; } .footer-col li + li { margin: 0; } }
 </style>

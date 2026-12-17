@@ -17,7 +17,7 @@ const whatsappLink = `https://wa.me/${company.phoneRaw.replace(/\D/g, '')}?text=
     </svg>
     <span>WhatsApp</span>
   </a>
-  <a href="/kontakt" class="sticky-btn sticky-form" aria-label="Anfrage senden">
+  <a href="/kontakt/" class="sticky-btn sticky-form" aria-label="Anfrage senden">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
       <polyline points="14 2 14 8 20 8"/>
@@ -30,8 +30,8 @@ const whatsappLink = `https://wa.me/${company.phoneRaw.replace(/\D/g, '')}?text=
 
 <style>
 .sticky-mobile-cta {
-  display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 200;
-  background: rgba(6, 8, 16, 0.95);
+  display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 90;
+  background: rgb(24 24 24 / .96);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border-top: 1px solid var(--c-border);
@@ -46,13 +46,14 @@ const whatsappLink = `https://wa.me/${company.phoneRaw.replace(/\D/g, '')}?text=
   transition: all 0.2s;
 }
 .sticky-btn span { font-size: 11px; }
-.sticky-call { color: var(--c-amber); }
-.sticky-whatsapp { color: #25D366; }
-.sticky-form { color: var(--c-red-bright); }
+.sticky-call { color: white; }
+.sticky-whatsapp { color: white; }
+.sticky-form { color: white; background: var(--c-cta); }
 .sticky-btn:active { transform: scale(0.95); background: rgba(255,255,255,0.05); }
 
 @media (max-width: 768px) {
   .sticky-mobile-cta { display: flex; }
-  body { padding-bottom: 60px; }
+  :global(body) { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  :global(body:has(.drive.is-on-stage)) .sticky-mobile-cta { display: none; }
 }
 </style>

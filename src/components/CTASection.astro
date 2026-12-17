@@ -1,4 +1,6 @@
 ---
+import { bookingUrl } from '@data/booking';
+import Arrow from './Arrow.astro';
 import { company } from '@data/site';
 
 interface Props {
@@ -22,7 +24,7 @@ const whatsappLink = `https://wa.me/${company.phoneRaw.replace(/\D/g, '')}?text=
     <div class="cta-card" data-anim="scale-in">
       <div class="cta-glow"></div>
       <div class="cta-content">
-        <h2 class="cta-title">{title}</h2>
+        <h2 class="cta-title display">{title}</h2>
         <p class="cta-subtitle">{subtitle}</p>
         <div class="cta-actions">
           <a href={`tel:${phoneLink}`} class="btn btn-primary btn-lg">
@@ -35,7 +37,7 @@ const whatsappLink = `https://wa.me/${company.phoneRaw.replace(/\D/g, '')}?text=
             </svg>
             WhatsApp
           </a>
-          <a href="/kontakt" class="btn btn-amber btn-lg">Formular</a>
+          <a href={bookingUrl(Astro.url.pathname)} class="btn btn-amber btn-lg">Zum Formular <Arrow size={18} /></a>
         </div>
       </div>
     </div>
@@ -43,26 +45,17 @@ const whatsappLink = `https://wa.me/${company.phoneRaw.replace(/\D/g, '')}?text=
 </section>
 
 <style>
-.cta-section { padding-block: clamp(3rem, 6vw, 6rem); }
-.cta-card {
-  position: relative; background: var(--grad-hero);
-  border: 1px solid var(--c-border-bright); border-radius: var(--r-xl);
-  padding: clamp(2rem, 5vw, 5rem); overflow: hidden; text-align: center;
-}
-.cta-glow {
-  position: absolute; top: -200px; left: 50%; transform: translateX(-50%);
-  width: 600px; height: 400px;
-  background: radial-gradient(ellipse at center, rgba(230, 57, 70, 0.15), transparent 70%);
-  pointer-events: none;
-}
-.cta-content { position: relative; z-index: 1; }
-.cta-title { font-size: clamp(1.5rem, 3vw + 1rem, 2.5rem); margin-bottom: 1rem; }
-.cta-subtitle { color: var(--c-text-muted); font-size: 1.1rem; max-width: 600px; margin-inline: auto; margin-bottom: 2.5rem; }
-.cta-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-.cta-compact .cta-card { padding: clamp(1.5rem, 3vw, 3rem); }
-.cta-compact .cta-title { font-size: clamp(1.25rem, 2vw + 0.5rem, 1.75rem); }
-@media (max-width: 768px) {
-  .cta-actions { flex-direction: column; width: 100%; }
-  .cta-actions .btn { width: 100%; }
-}
+  .cta-section { background: #cd2919; color: white; position: relative; overflow: clip; }
+  .cta-card { padding-block: clamp(3.5rem,6.5vw,7rem); }
+  .cta-glow { position: absolute; right: -5%; top: 0; height: 100%; width: 32%; background: repeating-linear-gradient(90deg,transparent 0 8%,#ffffff12 8% 20%); transform: skewX(-26deg); }
+  .cta-content { position: relative; }
+  .cta-title { font-size: clamp(2.5rem,6.2vw,6.2rem); max-width: 23ch; }
+  .cta-subtitle { margin-block: 1.2rem 2rem; font-size: clamp(1rem,1.45vw,1.28rem); }
+  .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn-primary { background: white; color: var(--ink); }
+  .btn-ghost { color: white; border-color: #fffa; }
+  .btn:hover { background: var(--ink); color: white; border-color: var(--ink); }
+  .btn-amber:hover { background: white; color: var(--ink); }
+  .cta-compact .cta-card { padding-block: clamp(2.5rem,5vw,5rem); }
+  @media (max-width: 625px) { .cta-actions .btn { width: 100%; } }
 </style>

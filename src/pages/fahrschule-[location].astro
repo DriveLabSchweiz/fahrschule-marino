@@ -1,4 +1,5 @@
 ---
+import { bookingUrl } from '@data/booking';
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Hero from '@components/Hero.astro';
@@ -20,7 +21,7 @@ const { location } = Astro.props;
 const locName = location.name;
 const locShort = location.nameShort;
 const locCanton = location.canton;
-const phoneLink = company.phone.replace(/\s/g, '');
+const phoneLink = company.phoneRaw;
 const nearbyLocations = location.nearby
   .map(slug => getLocation(slug))
   .filter(Boolean)
@@ -45,20 +46,20 @@ const localFAQ = [
   },
   {
     question: `Wie lange dauert der Weg zum Führerschein in ${locCanton}?`,
-    answer: `Im Kanton ${locCanton} gilt derselbe Ablauf wie in der ganzen Schweiz: Nothelferkurs, Theorieprüfung, VKU, Fahrstunden und praktische Prüfung. Mit regelmässigen Fahrstunden bist du typischerweise in 3 bis 6 Monaten bereit für die Prüfung.`,
+    answer: `Dein Zeitplan hängt von deinem Alter, dem Lernfahrausweis und deinem Lernfortschritt ab. Wer den Lernfahrausweis für die Kategorie B vor dem 20. Geburtstag erhält, muss grundsätzlich eine Lernphase von zwölf Monaten vor der praktischen Prüfung einhalten. Den genauen Ablauf klärst du mit dem zuständigen Strassenverkehrsamt; Antonio plant mit dir die Fahrstunden.`,
   },
 ];
 
 // Local schema
-const localSchema = {
+const localSchema = location.tier === 1 ? {
   '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
-  '@id': `${company.url}/fahrschule-${location.slug}#localbusiness`,
+  '@type': 'DrivingSchool',
+  '@id': `${company.url}/fahrschule-${location.slug}/#localbusiness`,
   name: `Fahrschule Antonio Marino ${locShort}`,
   parentOrganization: { '@id': `${company.url}/#organization` },
-  telephone: company.phone,
+  telephone: company.phoneRaw,
   email: company.email,
-  url: `${company.url}/fahrschule-${location.slug}`,
+  url: `${company.url}/fahrschule-${location.slug}/`,
   priceRange: company.priceRange,
   address: location.address.street ? {
     '@type': 'PostalAddress',
@@ -86,6 +87,15 @@ const localSchema = {
     opens: '07:00',
     closes: '21:00',
   }],
+} : {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  '@id': `${company.url}/fahrschule-${location.slug}/#service`,
+  name: `Fahrstunden in ${locShort}`,
+  serviceType: 'Fahrunterricht mit Abholservice',
+  url: `${company.url}/fahrschule-${location.slug}/`,
+  provider: { '@id': `${company.url}/#organization` },
+  areaServed: { '@type': 'City', name: location.name },
 };
 
 const breadcrumbSchema = {
@@ -93,15 +103,15 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: company.url },
-    { '@type': 'ListItem', position: 2, name: 'Standorte', item: `${company.url}/standorte` },
-    { '@type': 'ListItem', position: 3, name: locName, item: `${company.url}/fahrschule-${location.slug}` },
+    { '@type': 'ListItem', position: 2, name: 'Standorte', item: `${company.url}/standorte/` },
+    { '@type': 'ListItem', position: 3, name: locName, item: `${company.url}/fahrschule-${location.slug}/` },
   ],
 };
 ---
 
 <BaseLayout
   title={`Fahrschule ${locShort} – Fahrstunden & VKU | Antonio Marino`}
-  description={`Fahrschule Antonio Marino in ${locName}: Fahrstunden, VKU, Nothelferkurs und Prüfungsvorbereitung. ${location.tier === 1 ? 'Adresse: ' + location.address.street + ', ' + location.address.zip + ' ' + location.address.city + '.' : 'Lokale Expertise, flexible Zeiten, 5 Sprachen.'} Jetzt anrufen: ${company.phone}.`}
+  description={`Fahrstunden in ${locName} mit Antonio Marino: persönlicher Fahrunterricht, Abholservice und Prüfungsvorbereitung in 5 Sprachen. Jetzt Termin anfragen.`}
   schema={[localSchema, breadcrumbSchema]}
 >
   <Hero
@@ -110,7 +120,7 @@ const breadcrumbSchema = {
     titleHighlight={locName}
     subtitle={`${location.tier === 1 ? 'Direkt bei dir vor Ort' : 'Mit lokaler Expertise und persönlichem Abholservice'} – erfahrener Fahrlehrer, flexible Zeiten und 5 Sprachen. Dein Weg zum Führerschein beginnt hier.`}
     image="/antonio-hero.jpeg"
-    imageAlt={`Antonio Marino mit seinem modernen Fahrschulauto – Fahrschule in ${locName}`}
+    imageAlt="Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung"
   />
 
   <!-- Trust-Leiste mit animierten Countern -->
@@ -166,7 +176,7 @@ const breadcrumbSchema = {
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               {company.phone}
             </a>
-            <a href="/kontakt" class="btn btn-ghost">
+            <a href={bookingUrl(Astro.url.pathname)} class="btn btn-ghost">
               Anfrage senden
             </a>
           </div>
@@ -259,11 +269,11 @@ const breadcrumbSchema = {
             VKU, Nothelfer &amp; Motorrad auf Anfrage.
           </p>
           <div class="price-teaser-actions">
-            <a href="/preise" class="btn btn-primary btn-magnetic" style="width:100%;">
+            <a href="/preise/" class="btn btn-primary btn-magnetic" style="width:100%;">
               Alle Preise ansehen
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
-            <a href="/kontakt" class="btn btn-ghost" style="width:100%;">Angebot anfragen</a>
+            <a href={bookingUrl(Astro.url.pathname)} class="btn btn-ghost" style="width:100%;">Angebot anfragen</a>
           </div>
         </article>
       </div>
@@ -336,7 +346,7 @@ const breadcrumbSchema = {
         <div class="nearby-grid">
           {nearbyLocations.map((near, i) => (
             <a
-              href={`/fahrschule-${near!.slug}`}
+              href={`/fahrschule-${near!.slug}/`}
               class="nearby-card"
               data-anim="fade-up"
               data-anim-delay={(i * 0.06).toFixed(2)}
@@ -353,7 +363,7 @@ const breadcrumbSchema = {
           ))}
         </div>
         <p class="nearby-all reveal" data-anim-delay="0.1">
-          <a href="/standorte" class="text-accent">Alle Standorte ansehen →</a>
+          <a href="/standorte/" class="text-accent">Alle Standorte ansehen →</a>
         </p>
       </div>
     </section>

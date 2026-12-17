@@ -18,6 +18,7 @@
  * Only procedural assets from ./assets/* + palette contract. No textures.
  */
 
+import { addMap } from './nightMap.js';
 import * as THREE from 'three';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
@@ -26,7 +27,7 @@ import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 
 import { PALETTE, NAMES, matBody, matGlow } from './palette.js';
 import {
-  createBus, createSchoolCar, createMoto, tickVehicles,
+  createBus, createMoto, tickVehicles,
 } from './assets/vehicles.js';
 import {
   createNothelferSchool, createOptician, createAmt, createVku, tickBuildings,
@@ -56,7 +57,7 @@ export class JourneyScene {
     this._running = false;
     this._disposed = false;
     this._raf = 0;
-    this._clock = new THREE.Clock();
+    this._lastFrame = performance.now();
     this._elapsed = 0;
     this._lastHero = new THREE.Vector3();
     this._wheelSpin = 0;
@@ -117,7 +118,7 @@ export class JourneyScene {
       alpha: false,
       powerPreference: 'high-performance',
     });
-    const dprCap = this._isMobile ? 1.5 : 2;
+    const dprCap = this._isMobile ? 1.4 : 1.25;
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, dprCap));
     renderer.setSize(this._w(), this._h(), false);
     renderer.setClearColor(PALETTE.bg, 1);
@@ -157,6 +158,7 @@ export class JourneyScene {
   }
 
   _initComposer() {
+    if (!this.bloomEnabled) return;
     const composer = new EffectComposer(this.renderer);
     composer.setSize(this._w(), this._h());
     composer.setPixelRatio(this.renderer.getPixelRatio());
@@ -210,6 +212,9 @@ export class JourneyScene {
     this.zielPos = new THREE.Vector3(0, 0, zielZ);
 
     // --- road ribbons -----------------------------------------------------
+    const kerb = this.mainCurve.getPointAt(0);
+    const approach = new THREE.LineCurve3(kerb.clone().addScaledVector(this.mainCurve.getTangentAt(0), -26), kerb);
+    scene.add(createRoad(approach, 8));
     scene.add(createRoad(this.mainCurve, 8));
     scene.add(createRoad(this.branchCurve.moto, 5.5));
     scene.add(createRoad(this.branchCurve.car, 5.5));
@@ -251,7 +256,7 @@ export class JourneyScene {
     // Six evenly-spaced stations on the main road before the fork. Numbers
     // match the overlay cards exactly (see Journey3D.astro).
 
-    // 1) START — bus stop with the bus waiting  (card #1: "Steig ein")
+    // 1) START — bus stop with the bus waiting (card #1: "An Bord")
     this._station(this.mainCurve, 0.02, 'right', 7, () => createBusStop());
     this._stationMarker(this.mainCurve, 0.02, 'right', 1);
 
@@ -267,12 +272,12 @@ export class JourneyScene {
     this._phoneStation = this._station(this.mainCurve, 0.50, 'left', 7, () => createPhoneProp());
     this._stationMarker(this.mainCurve, 0.50, 'left', 4);
 
-    // 5) THEORIEPRÜFUNG — Strassenverkehrsamt on the right, imposing  (card #5)
-    this._station(this.mainCurve, 0.66, 'right', 14, () => createAmt());
+    // 5) VKU — Verkehrskunde before the theory exam
+    this._station(this.mainCurve, 0.66, 'right', 12, () => createVku());
     this._stationMarker(this.mainCurve, 0.66, 'right', 5);
 
-    // 6) VKU — Verkehrskunde schoolhouse on the left, before the fork (card #6)
-    this._station(this.mainCurve, 0.82, 'left', 12, () => createVku());
+    // 6) THEORIEPRÜFUNG — Strassenverkehrsamt before the fork
+    this._station(this.mainCurve, 0.82, 'left', 14, () => createAmt());
     this._stationMarker(this.mainCurve, 0.82, 'left', 6);
 
     // branch stations after the fork — numbers continue the sequence.
@@ -288,8 +293,8 @@ export class JourneyScene {
     this.bus = createBus();
     scene.add(this.bus);
 
-    this.car = createSchoolCar();
-    scene.add(this.car);
+    // The car route uses a driver eye point on the spline.
+    this.car = new THREE.Object3D();
     this.moto = createMoto();
     scene.add(this.moto);
     this.vehicles = { car: this.car, moto: this.moto };
@@ -309,11 +314,12 @@ export class JourneyScene {
     // lamp heads + the brighter hemisphere fill).
     this._addLitStreetlight(this.mainCurve, 0.02, 'left');   // start / bus stop
     this._addLitStreetlight(this.mainCurve, 0.50, 'right');  // theorie
-    this._addLitStreetlight(this.mainCurve, 0.82, 'right');  // VKU / pre-fork
+    this._addLitStreetlight(this.mainCurve, 0.82, 'right');  // theory exam
     this._addLitStreetlight(this.branchCurve.car, 0.35, 'left'); // branch
 
     // --- ZIEL goal gate + confetti ---------------------------------------
     this._buildGoal();
+    this._updateMap = addMap(scene, this.mainCurve, this.branchCurve, approach);
 
     // --- swap in hand-modelled GLBs once loaded (procedural stays as fallback)
     this._swapInModels();
@@ -442,13 +448,6 @@ export class JourneyScene {
       });
     }
 
-    // Fahrschul-Auto — the hand-modelled Cupra Born replaces the procedural
-    // school car (wheel groups carry isWheel extras; front faces +Z; y=0).
-    this._swapModel('cupra-born-marino.glb', this.car, (glb) => {
-      this.car = glb;
-      this.vehicles.car = glb;
-      if (!this._introActive) this.setProgress(this._t);
-    });
   }
 
   /** Place a building/prop station beside a curve at param u, facing the road. */
@@ -485,8 +484,8 @@ export class JourneyScene {
     ctx.arc(S / 2, S / 2, S * 0.42, 0, Math.PI * 2);
     ctx.fillStyle = '#e63946';                 // PALETTE.red
     ctx.fill();
-    ctx.lineWidth = S * 0.055;
-    ctx.strokeStyle = '#ffd23f';               // amber ring
+    ctx.lineWidth = S * 0.025;
+    ctx.strokeStyle = '#ffffff';               // amber ring
     ctx.stroke();
     ctx.fillStyle = '#ffffff';
     ctx.font = `bold ${Math.floor(S * 0.5)}px "Helvetica Neue", Arial, sans-serif`;
@@ -528,7 +527,7 @@ export class JourneyScene {
     });
     const sprite = new THREE.Sprite(spMat);
     sprite.scale.set(0.9, 0.9, 1);
-    sprite.position.y = 3.5;
+    sprite.position.y = 7;
     g.add(sprite);
 
     g.userData = {
@@ -581,7 +580,7 @@ export class JourneyScene {
       let ringI = ud.baseRing * (0.55 + near * 0.55);   // ~0.66 .. 1.3
       let ringOp = 0.5 + near * 0.35;
       let beamOp = 0.03 + near * 0.06;                  // capped ≤ 0.12
-      let sprS = 0.9 + near * 0.12;
+      let sprS = 2.6 + near * 2.0;
       if (isCur) { ringI *= 1.25; ringOp = Math.min(0.95, ringOp + 0.12); beamOp += 0.02; sprS += 0.1; }
       if (inactive) { ringI *= 0.4; ringOp *= 0.4; beamOp *= 0.35; }
 
@@ -589,8 +588,10 @@ export class JourneyScene {
       ud.ringMat.opacity = ringOp;
       ud.ring.scale.setScalar(1 + (isCur ? 0.06 : 0.02) * pulse * (0.4 + near));
       ud.beamMat.opacity = Math.min(0.12, beamOp) * (0.85 + 0.15 * pulse);
-      ud.sprite.scale.set(sprS, sprS, 1);
-      ud.spMat.opacity = inactive ? 0.4 : 1;
+      // A marker must stay beside the bus even when the camera is at the stop.
+      const size = Math.min(sprS, .071 * this.camera.position.distanceTo(m.position));
+      ud.sprite.scale.set(size, size, 1);
+      ud.spMat.opacity = inactive ? 0.2 : 0.4 + near * 0.6;
     }
   }
 
@@ -738,22 +739,15 @@ export class JourneyScene {
       this._placeOnCurve(this.bus, this.mainCurve, 1, 0.004);
     }
 
-    // --- camera: behind & above the hero, looking a little ahead ---------
-    const tan = curve.getTangentAt(u);
-    const ahead = curve.getPointAt(clamp01(u + 0.03));
-    const back = hero === this.bus ? 15 : 9.5;
-    const height = hero === this.bus ? 7.5 : 5.2;
-
-    this._camPosTarget.copy(heroPos)
-      .addScaledVector(tan, -back)
-      .add(new THREE.Vector3(0, height, 0));
-    this._camLookTarget.copy(ahead).add(new THREE.Vector3(0, 1.6, 0));
-
-    // At the very end, pull back to reveal the goal gate.
-    if (t01 > 0.9) {
-      const k = (t01 - 0.9) / 0.1;
-      this._camLookTarget.lerp(new THREE.Vector3(this.zielPos.x, 5, this.zielPos.z), k * 0.6);
-    }
+    // Follow the bus out of the stop, then lift up to reveal the route.
+    const lift = THREE.MathUtils.smoothstep(t01, .012, .093);
+    const portrait = this.camera.aspect < 1;
+    const angle = lerp(-.18, .55 * Math.sin(t01 * 11 - .7), lift);
+    const height = lerp(portrait ? 29 : 18, 54 + 10 * Math.cos(t01 * 19) + 40 * Math.exp(-t01 * 33), lift);
+    const radius = lerp(portrait ? 22 : 17, 35 + 13 * Math.sin(t01 * 15), lift);
+    this._camPosTarget.set(heroPos.x + radius*Math.sin(angle), height, heroPos.z - radius*Math.cos(angle));
+    this._camLookTarget.copy(heroPos);
+    this._camLookTarget.z += lerp(2, 6, lift);
 
     // --- traffic light: red until the approach, green near the fork ------
     this._updateTrafficLight(t01);
@@ -932,7 +926,9 @@ export class JourneyScene {
   start() {
     if (this._running) return;
     this._running = true;
-    this._clock.getDelta(); // reset
+    this._lastFrame = performance.now();
+    this._camPos.copy(this._camPosTarget);
+    this._camLook.copy(this._camLookTarget);
     const loop = () => {
       if (!this._running) return;
       this._raf = requestAnimationFrame(loop);
@@ -948,19 +944,21 @@ export class JourneyScene {
   }
 
   _render() {
-    const dt = Math.min(this._clock.getDelta(), 0.05);
+    const now = performance.now();
+    const dt = Math.min((now - this._lastFrame) / 1000, 0.05);
+    this._lastFrame = now;
     this._elapsed += dt;
     const t = this._elapsed;
 
     // idle animation on assets
     tickVehicles(this.bus, t);
-    tickVehicles(this.car, t);
     tickVehicles(this.moto, t);
     this.buildingGroups.forEach((g) => tickBuildings(g, t));
     // environment tick (phone shimmer, decorative lights). We drive the fork
     // traffic light ourselves via progress, so skip auto-cycling it.
     tickEnvironment(this.scene, t);
     this._updateTrafficLight(this._t); // re-assert progress-based signal
+    this._updateMap(this._t, this._branch, t, this._lastHero);
     this._tickMarkers();               // station-marker pulse / current highlight
 
     // confetti burst near the goal
@@ -984,8 +982,8 @@ export class JourneyScene {
     // camera: while the cinematic intro is active it drives the camera itself
     // (via applyCamera each frame); otherwise smoothly chase the follow target.
     if (!this._introActive) {
-      this._camPos.lerp(this._camPosTarget, 0.12);
-      this._camLook.lerp(this._camLookTarget, 0.12);
+      this._camPos.lerp(this._camPosTarget, 1 - Math.exp(-25 * dt));
+      this._camLook.lerp(this._camLookTarget, 1 - Math.exp(-25 * dt));
       this.camera.position.copy(this._camPos);
       this.camera.lookAt(this._camLook);
     }
@@ -1014,6 +1012,7 @@ export class JourneyScene {
     const w = this._w(), h = this._h();
     if (w === 0 || h === 0) return;
     this.camera.aspect = w / h;
+    this.camera.setViewOffset(w,h,w > 760 ? -w*.17 : 0,w > 760 ? -h*.01 : -h*.14,w,h);
     this.camera.updateProjectionMatrix();
     this.renderer.setSize(w, h, false);
     if (this.composer) this.composer.setSize(w, h);
@@ -1041,12 +1040,12 @@ export class JourneyScene {
   // beat map exposed to the overlay (global-t centres)
   get STATIONS() {
     return [
-      { id: 'start', t: 0.02 },
-      { id: 'nothelfer', t: 0.11 },
-      { id: 'sehtest', t: 0.20 },
+      { id: 'start', t: 0.012 },
+      { id: 'nothelfer', t: 0.108 },
+      { id: 'sehtest', t: 0.204 },
       { id: 'theorie', t: 0.30 },
-      { id: 'pruefung-theorie', t: 0.40 },
-      { id: 'vku', t: 0.49 },
+      { id: 'vku', t: 0.396 },
+      { id: 'pruefung-theorie', t: 0.492 },
       { id: 'fork', t: T_FORK },
       { id: 'branch-1', t: 0.74 },
       { id: 'branch-2', t: 0.86 },

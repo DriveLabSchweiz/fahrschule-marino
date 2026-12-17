@@ -1,4 +1,6 @@
 ---
+import { bookingUrl } from '@data/booking';
+import { responsiveImage } from '@data/images';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Hero from '@components/Hero.astro';
 import CTASection from '@components/CTASection.astro';
@@ -43,7 +45,7 @@ const faqItems = [
 ---
 
 <BaseLayout
-  title="Fahrstunden in der Schweiz | Antonio Marino"
+  title="Fahrstunden in Lachen & Region | Antonio Marino"
   description="Fahrstunden mit erfahrenem Fahrlehrer Antonio Marino. Individueller Unterricht, Abholservice, 5 Sprachen. Flexible Zeiten nach Feierabend und am Wochenende."
   schema={serviceSchema}
 >
@@ -77,8 +79,8 @@ const faqItems = [
             Besonderen Wert legen wir auf vorausschauendes Fahren, das richtige Verhalten an vielbefahrenen Kreuzungen und das Navigieren in verkehrsreichen Zonen. Denn das ist es, was dich im Alltag – und in der Prüfung – sicher macht.
           </p>
           <div class="intro-actions">
-            <a href="/kontakt" class="btn btn-primary btn-magnetic">Erste Fahrstunde buchen</a>
-            <a href="/preise" class="btn btn-ghost">Preise ansehen</a>
+            <a href={bookingUrl(Astro.url.pathname)} class="btn btn-primary btn-magnetic">Erste Fahrstunde buchen</a>
+            <a href="/preise/" class="btn btn-ghost">Preise ansehen</a>
           </div>
         </div>
 
@@ -115,7 +117,7 @@ const faqItems = [
             So läuft eine Fahrstunde<br>bei Antonio ab
           </h2>
         </div>
-        <a href="/fahrpruefung" class="section-head-link btn btn-ghost btn-magnetic" data-anim="fade-up" data-anim-delay="0.12">
+        <a href="/fahrpruefung/" class="section-head-link btn btn-ghost btn-magnetic" data-anim="fade-up" data-anim-delay="0.12">
           Prüfungsvorbereitung
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
@@ -159,10 +161,8 @@ const faqItems = [
         <!-- Foto -->
         <figure class="trust-photo" data-anim="slide-right">
           <img
-            src="/antonio-driving.jpeg"
-            alt="Antonio Marino am Steuer – Fahrstunde im modernen Fahrschulauto"
-            width="800"
-            height="600"
+            {...await responsiveImage('/antonio-driving.jpeg', '(max-width: 900px) 90vw, 45vw')}
+            alt="Antonio Marino am Steuer des weissen Cupra Born mit Fahrschul-Beschriftung"
             loading="lazy"
             decoding="async"
           />
@@ -271,7 +271,7 @@ const faqItems = [
             Faire Preise pro Lektion –<br>ohne versteckte Kosten
           </h2>
         </div>
-        <a href="/preise" class="section-head-link btn btn-ghost btn-magnetic" data-anim="fade-up" data-anim-delay="0.12">
+        <a href="/preise/" class="section-head-link btn btn-ghost btn-magnetic" data-anim="fade-up" data-anim-delay="0.12">
           Alle Preise &amp; Abos
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
@@ -288,7 +288,7 @@ const faqItems = [
               <span class="price-amount">{p.price}</span>
             </span>
             <span class="price-card-note">{p.note}</span>
-            <a href="/preise" class="price-card-link" aria-label={`${p.name} – Preisdetails ansehen`}>
+            <a href="/preise/" class="price-card-link" aria-label={`${p.name} – Preisdetails ansehen`}>
               Details
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
@@ -297,7 +297,7 @@ const faqItems = [
       </div>
       <p class="price-foot text-muted" data-anim="fade-in">
         Lieber im Paket lernen? Abos &amp; Intensivkurse sparen bis zu CHF 572 →
-        <a href="/preise">alle Pakete ansehen</a>.
+        <a href="/preise/">alle Pakete ansehen</a>.
       </p>
     </div>
   </section>

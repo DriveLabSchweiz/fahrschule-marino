@@ -44,7 +44,7 @@ export const company = {
     instagram: 'https://www.instagram.com/fahrschuleantoniomarino/',
   },
   partner: 'DriveLab',
-  priceRange: '€€',
+  priceRange: 'CHF',
   established: '2001',
 } as const;
 
@@ -338,7 +338,7 @@ export const services: Service[] = [
     icon: 'car',
     description: 'Individuelle Fahrstunden mit erfahrenem Fahrlehrer – abgeholt an deinem Wunschort.',
     keywords: ['Fahrstunden', 'Autofahrstunden', 'Fahrunterricht', 'Autofahren lernen', 'Führerschein machen'],
-    duration: '60–90 Min',
+    duration: '45 oder 75 Min',
   },
   {
     slug: 'verkehrskundeunterricht',
@@ -389,36 +389,36 @@ export const services: Service[] = [
 
 // Hauptnavigation
 export const mainNav = [
-  { label: 'Fahrschule', href: '/fahrstunden' },
-  { label: 'Leistungen', href: '/leistungen', children: [
-    { label: 'Fahrstunden', href: '/fahrstunden' },
-    { label: 'VKU', href: '/verkehrskundeunterricht' },
-    { label: 'Nothelferkurs', href: '/nothelferkurs' },
-    { label: 'Prüfungsvorbereitung', href: '/fahrpruefung' },
-    { label: 'Kontrollfahrt', href: '/kontrollfahrt' },
-    { label: 'Motorradgrundkurs', href: '/motorradgrundkurs' },
+  { label: 'Fahrschule', href: '/fahrstunden/' },
+  { label: 'Leistungen', href: '/leistungen/', children: [
+    { label: 'Fahrstunden', href: '/fahrstunden/' },
+    { label: 'VKU', href: '/verkehrskundeunterricht/' },
+    { label: 'Nothelferkurs', href: '/nothelferkurs/' },
+    { label: 'Prüfungsvorbereitung', href: '/fahrpruefung/' },
+    { label: 'Kontrollfahrt', href: '/kontrollfahrt/' },
+    { label: 'Motorradgrundkurs', href: '/motorradgrundkurs/' },
   ]},
-  { label: 'Standorte', href: '/standorte', children: physicalLocations.map(l => ({ label: l.nameShort, href: `/fahrschule-${l.slug}` })) },
-  { label: 'Preise', href: '/preise' },
-  { label: 'Über uns', href: '/ueber-uns' },
-  { label: 'Blog', href: '/blog' },
-  { label: 'Kontakt', href: '/kontakt' },
+  { label: 'Standorte', href: '/standorte/', children: physicalLocations.map(l => ({ label: l.nameShort, href: `/fahrschule-${l.slug}/` })) },
+  { label: 'Preise', href: '/preise/' },
+  { label: 'Über uns', href: '/ueber-uns/' },
+  { label: 'Blog', href: '/blog/' },
+  { label: 'Kontakt', href: '/kontakt/' },
 ] as const;
 
 // Footer-Links
 export const footerNav = {
   leistungen: [
-    { label: 'Fahrstunden', href: '/fahrstunden' },
-    { label: 'Verkehrskundeunterricht', href: '/verkehrskundeunterricht' },
-    { label: 'Nothelferkurs', href: '/nothelferkurs' },
-    { label: 'Prüfungsvorbereitung', href: '/fahrpruefung' },
-    { label: 'Kontrollfahrt', href: '/kontrollfahrt' },
-    { label: 'Motorradgrundkurs', href: '/motorradgrundkurs' },
+    { label: 'Fahrstunden', href: '/fahrstunden/' },
+    { label: 'Verkehrskundeunterricht', href: '/verkehrskundeunterricht/' },
+    { label: 'Nothelferkurs', href: '/nothelferkurs/' },
+    { label: 'Prüfungsvorbereitung', href: '/fahrpruefung/' },
+    { label: 'Kontrollfahrt', href: '/kontrollfahrt/' },
+    { label: 'Motorradgrundkurs', href: '/motorradgrundkurs/' },
   ],
   rechtliches: [
-    { label: 'Impressum', href: '/impressum' },
-    { label: 'Datenschutz', href: '/datenschutz' },
-    { label: 'AGB', href: '/agb' },
+    { label: 'Impressum', href: '/impressum/' },
+    { label: 'Datenschutz', href: '/datenschutz/' },
+    { label: 'AGB', href: '/agb/' },
   ],
 } as const;
 

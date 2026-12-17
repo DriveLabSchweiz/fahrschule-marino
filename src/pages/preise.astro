@@ -1,4 +1,5 @@
 ---
+import { bookingUrl } from '@data/booking';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Hero from '@components/Hero.astro';
 import CTASection from '@components/CTASection.astro';
@@ -70,7 +71,7 @@ const priceSchema = {
   '@context': 'https://schema.org',
   '@type': 'OfferCatalog',
   name: `Preise & Pakete – ${company.name}`,
-  url: `${company.url}/preise`,
+  url: `${company.url}/preise/`,
   provider: { '@id': `${company.url}/#organization` },
   itemListElement: [...lessonOffers, ...aboOffers, ...requestOffers],
 };
@@ -78,7 +79,7 @@ const priceSchema = {
 
 <BaseLayout
   title="Preise & Pakete | Antonio Marino"
-  description={`Transparente Preise der Fahrschule Antonio Marino: Fahrlektion ab CHF 103, 75-Min-Lektion CHF 171.60, Sparpakete bis CHF 3'960. VKU, Nothelfer & Motorradgrundkurs auf Anfrage. Jetzt anfragen: ${company.phone}.`}
+  description={`Preise der Fahrschule Antonio Marino: Fahrlektion 45 Min CHF ${priceList[0].price}, 75 Min CHF ${priceList[1].price}. Alle Lektionen, Pakete und Zusatzkosten im Überblick.`}
   schema={priceSchema}
 >
   <Hero
@@ -146,7 +147,7 @@ const priceSchema = {
               <span class="price-amount">{chf(item.price!)}</span>
             </div>
             <a
-              href="/kontakt"
+              href={bookingUrl('fahrstunden')}
               class={`btn ${item.popular ? 'btn-primary btn-magnetic' : 'btn-ghost'}`}
               style="width:100%;"
             >
@@ -191,7 +192,7 @@ const priceSchema = {
               </div>
               <span class="save-badge">spare CHF {abo.savings}</span>
               <a
-                href="/kontakt"
+                href={bookingUrl('fahrstunden')}
                 class={`btn ${isBest ? 'btn-cta btn-magnetic' : 'btn-ghost'}`}
                 style="width:100%; margin-top:auto;"
               >
@@ -232,7 +233,7 @@ const priceSchema = {
             <div class="price-block">
               <span class="price-on-request">Preis auf Anfrage</span>
             </div>
-            <a href="/kontakt" class="btn btn-ghost" style="width:100%; margin-top:auto;">
+            <a href={bookingUrl(course.name)} class="btn btn-ghost" style="width:100%; margin-top:auto;">
               Jetzt anfragen
             </a>
           </article>
@@ -242,7 +243,7 @@ const priceSchema = {
       <p class="courses-hint reveal" data-anim-delay="0.1">
         Lieber direkt sprechen? Ruf Antonio an unter
         <a href={`tel:${phoneLink}`} class="text-accent">{company.phone}</a>
-        oder schreib uns über das <a href="/kontakt" class="text-accent">Kontaktformular</a>.
+        oder schreib uns über das <a href={bookingUrl('')} class="text-accent">Kontaktformular</a>.
       </p>
     </div>
   </section>
@@ -271,7 +272,7 @@ const priceSchema = {
 .section-lead strong { color: var(--c-accent-bright); }
 
 /* ── Vertrauens-Leiste ───────────────────────────────────────────── */
-.trust-strip-section { padding-top: 0; }
+.trust-strip-section { padding-block: 2rem 0; }
 .trust-strip {
   display: flex;
   align-items: center;
@@ -318,7 +319,7 @@ const priceSchema = {
 }
 .price-amount {
   font-family: var(--font-display);
-  font-size: var(--fs-4xl);
+  font-size: clamp(1.5rem, 2.15vw, 2.05rem);
   font-weight: var(--fw-extrabold);
   color: var(--c-text);
   line-height: 1;
@@ -357,7 +358,7 @@ const priceSchema = {
 }
 .ribbon-best {
   background: var(--c-cta);
-  color: var(--c-text);
+  color: white;
   box-shadow: var(--sh-cta);
 }
 
@@ -416,7 +417,7 @@ const priceSchema = {
   right: -10%;
   width: 520px;
   height: 520px;
-  background: radial-gradient(circle at center, rgba(0, 112, 99, 0.18), transparent 65%);
+  background: radial-gradient(circle at center, var(--c-accent-glow), transparent 65%);
   pointer-events: none;
   z-index: 0;
 }
@@ -455,7 +456,7 @@ const priceSchema = {
   margin-bottom: var(--sp-5);
   border-radius: var(--r-full);
   background: var(--grad-teal);
-  color: var(--c-text);
+  color: white;
   font-family: var(--font-display);
   font-size: var(--fs-sm);
   font-weight: var(--fw-bold);
@@ -529,5 +530,17 @@ const priceSchema = {
   .trust-strip { gap: var(--sp-4); }
   .trust-item { flex: 1 1 40%; }
   .price-amount { font-size: var(--fs-3xl); }
+}
+.lesson-card, .abo-card { padding: clamp(20px, 2vw, 34px); }
+.lesson-card:has(.ribbon), .abo-card:has(.ribbon) { padding-top: 4rem; }
+.ribbon { left: clamp(20px, 2vw, 34px); right: auto; }
+.abo-card .btn { padding-inline: 12px; }
+.price-amount { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.abos-section { background: var(--c-bg-2); }
+@media (max-width: 760px) {
+  .trust-strip { display: grid; grid-template-columns: 1fr 1fr; padding: 24px 12px; gap: 26px 8px; }
+  .trust-divider { display: none; }
+  .trust-label { font-size: .63rem; }
+  .admin-note { display: block; }
 }
 </style>

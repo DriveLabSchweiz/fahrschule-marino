@@ -27,8 +27,8 @@ const faqSchema = generateSchema ? {
 ---
 
 <section class="faq-section">
-  <div class="container container-narrow">
-    <h2 class="faq-title reveal">{title}</h2>
+  <div class="container">
+    <h2 class="faq-title reveal display">{title}</h2>
     <div class="faq-list">
       {items.map((item, i) => (
         <details class="faq-item reveal" style={`transition-delay: ${i * 0.05}s`}>
@@ -52,63 +52,16 @@ const faqSchema = generateSchema ? {
 )}
 
 <style>
-.faq-section {
-  padding-block: clamp(3rem, 6vw, 6rem);
-}
-
-.faq-title {
-  text-align: center;
-  margin-bottom: var(--sp-8);
-}
-
-.faq-list {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-3);
-}
-
-.faq-item {
-  background: var(--c-surface);
-  border: 1px solid var(--c-border);
-  border-radius: var(--r-md);
-  overflow: hidden;
-  transition: border-color var(--t-fast);
-}
-
-.faq-item[open] {
-  border-color: var(--c-accent-dim);
-}
-
-.faq-question {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-4);
-  padding: var(--sp-5);
-  font-family: var(--font-display);
-  font-size: var(--fs-base);
-  font-weight: var(--fw-semibold);
-  cursor: pointer;
-  list-style: none;
-}
-
-.faq-question::-webkit-details-marker {
-  display: none;
-}
-
-.faq-icon {
-  flex-shrink: 0;
-  color: var(--c-accent);
-  transition: transform var(--t-base);
-}
-
-.faq-item[open] .faq-icon {
-  transform: rotate(180deg);
-}
-
-.faq-answer {
-  padding: 0 var(--sp-5) var(--sp-5);
-  color: var(--c-text-muted);
-  line-height: var(--lh-relaxed);
-}
+  .faq-section { padding-block: clamp(4rem,8vw,8rem); }
+  .container { display: grid; grid-template-columns: 37fr 60fr; gap: clamp(2rem,5vw,6rem); }
+  .faq-title { font-size: clamp(2.7rem,5.5vw,5.5rem); }
+  .faq-item { border-bottom: 1px solid var(--c-border); }
+  .faq-list { border-top: 1px solid var(--c-border); }
+  .faq-question { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.35rem 0; font: 600 clamp(1rem,1.4vw,1.3rem)/1.35 var(--font-body); letter-spacing: -.03em; }
+  .faq-question::-webkit-details-marker { display: none; }
+  .faq-icon { display: grid; place-items: center; flex: none; border: 1px solid var(--c-border); width: 38px; height: 38px; border-radius: 50%; transition: transform var(--t-base); }
+  .faq-item[open] .faq-icon { background: var(--ink); color: white; transform: rotate(180deg); }
+  summary:hover { color: var(--c-accent); }
+  .faq-answer { color: var(--c-text-muted); padding: 0 2rem 1.5rem 0; }
+  @media (max-width: 840px) { .container { grid-template-columns: 1fr; } }
 </style>

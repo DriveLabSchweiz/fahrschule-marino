@@ -1,4 +1,5 @@
 ---
+import { bookingUrl } from '@data/booking';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Hero from '@components/Hero.astro';
 import CTASection from '@components/CTASection.astro';
@@ -19,7 +20,7 @@ const modules = [
     num: '02',
     accent: 'teal',
     title: 'Mensch & Fahrzeug',
-    desc: 'Physikalische Grundlagen: Brems- und Anhalteweg, Fliehkraft in der Kurve, Reifen, Sicherheitssysteme und ihre Grenzen.',
+    desc: 'Wie wirken sich Reifen und Geschwindigkeit auf Bremsweg und Kurvenfahrt aus? Du lernst auch die Grenzen von Sicherheits-, Assistenz- und Automatisierungssystemen kennen.',
   },
   {
     num: '03',
@@ -36,14 +37,15 @@ const modules = [
 ];
 
 const voraussetzungen = [
-  { title: 'Gültiger Lernfahrausweis', desc: 'Du hast deinen Lernfahrausweis der Kategorie B bereits in der Tasche.' },
-  { title: 'Vor der praktischen Prüfung', desc: 'Der VKU muss absolviert sein, bevor du zur praktischen Führerprüfung antrittst.' },
+  { title: 'Ab 1. Januar 2027', desc: 'Besuche den VKU, bevor du dich zur Basistheorieprüfung anmeldest. Für den Kurs brauchst du dann deine FABER-PIN und musst das Mindestalter erreicht haben. Die PIN erhältst du beim Strassenverkehrsamt deines Wohnkantons.' },
+  { title: 'Theorie schon bestanden?', desc: 'Hast du die Theorieprüfung vor 2027 bestanden und fehlt dir noch der VKU? Dann weise den Kurs spätestens bei der Anmeldung zur praktischen Prüfung nach, sofern du nicht davon befreit bist.' },
+  { title: 'Kurs bis Ende 2026', desc: 'Für einen VKU bis zum 31. Dezember 2026 brauchst du noch einen gültigen Lernfahrausweis.' },
   { title: 'Keine Vorkenntnisse nötig', desc: 'Wir starten bei null – Theorie und Fallbeispiele aus deiner Region, verständlich erklärt.' },
 ];
 
 const faqItems = [
   { question: 'Was ist der VKU?', answer: 'Der Verkehrskundeunterricht ist ein obligatorischer 8-stündiger Kurs für alle Lernfahrenden der Kategorie B. Er vermittelt grundlegendes Wissen über Verkehrssicherheit, Umweltbewusstsein und Gefahrenerkennung.' },
-  { question: 'Wann muss ich den VKU besuchen?', answer: 'Der VKU muss vor der praktischen Prüfung absolviert werden. Die Bescheinigung ist 2 Jahre gültig.' },
+  { question: 'Wann muss ich den VKU besuchen?', answer: 'Ab dem 1. Januar 2027 besuchst du den VKU vor der Anmeldung zur Basistheorieprüfung. Hast du die Theorie vor 2027 bestanden, kannst du den VKU bis zur Anmeldung zur praktischen Prüfung nachholen. Seit dem 1. Januar 2021 absolvierte Verkehrskundekurse sind grundsätzlich unbefristet gültig.' },
   { question: 'Wie ist der VKU aufgeteilt?', answer: 'Die 8 Stunden werden meist auf vier Lektionen verteilt – oft auf zwei Halbtage oder vier Abende. Antonio Marino bespricht mit dir, welche Variante in deinen Alltag passt.' },
   { question: 'In welcher Sprache findet der VKU statt?', answer: `Antonio Marino unterrichtet auf ${company.languages.join(', ')}. Frag einfach nach, in welcher Sprache du den Kurs gerne besuchen möchtest.` },
   { question: 'Wie viel kostet der VKU?', answer: `Den aktuellen Preis erfährst du direkt bei Antonio unter ${company.phone} oder über das Kontaktformular. Wir bieten faire Preise und kleine Gruppen.` },
@@ -70,22 +72,22 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: company.url },
-    { '@type': 'ListItem', position: 2, name: 'Leistungen', item: `${company.url}/leistungen` },
-    { '@type': 'ListItem', position: 3, name: 'Verkehrskundeunterricht', item: `${company.url}/verkehrskundeunterricht` },
+    { '@type': 'ListItem', position: 2, name: 'Leistungen', item: `${company.url}/leistungen/` },
+    { '@type': 'ListItem', position: 3, name: 'Verkehrskundeunterricht', item: `${company.url}/verkehrskundeunterricht/` },
   ],
 };
 ---
 
 <BaseLayout
   title="Verkehrskundeunterricht (VKU) | Antonio Marino"
-  description="Verkehrskundeunterricht (VKU) bei der Fahrschule Antonio Marino. 8 Stunden Pflichtkurs für Lernfahrende der Kategorie B. Kleine Gruppen, erfahrene Dozenten, mehrere Sprachen. Jetzt anfragen!"
+  description="Verkehrskundeunterricht (VKU) für die Kategorie B: 8 Stunden Vorbereitung auf den Strassenverkehr. Ablauf, Voraussetzungen und Anmeldung bei Antonio Marino."
   schema={[courseSchema, breadcrumbSchema]}
 >
   <Hero
     eyebrow="VKU · 8 Stunden Pflicht"
     title="Verkehrskunde-"
     titleHighlight="unterricht."
-    subtitle="8 Stunden, die dich sicherer machen. Der Pflichtkurs für alle Lernfahrenden der Kategorie B – interaktiv, praxisnah und in deiner Sprache."
+    subtitle="Ab 1. Januar 2027 besuchst du den VKU vor der Theorieprüfung. In acht Stunden übst du mit Antonio, Gefahren im Verkehr früh zu erkennen."
     image="/antonio-driving.jpeg"
     imageAlt="Antonio Marino am Steuer seines Fahrschulautos – erfahrener Dozent für den Verkehrskundeunterricht"
   />
@@ -106,13 +108,14 @@ const breadcrumbSchema = {
             umweltbewussten Fahrens kennen.
           </p>
           <p class="intro-text" data-anim="fade-up" data-anim-delay="0.22">
-            Bei Antonio Marino ist der VKU kein langweiliger Frontalunterricht, sondern
-            Diskussion, echte Fallbeispiele und Verkehrssituationen aus deiner Region.
-            So bleibt hängen, was im Alltag – und in der Prüfung – wirklich zählt.
+            Mit Antonio Marino besprichst du Verkehrssituationen aus deiner Region.
+            Was siehst du zum Beispiel an der Haltestelle, wenn ein Kind hinter dem Bus
+            die Strasse überqueren will? Solche Fälle bereiten dich auf die Theorieprüfung
+            und deine ersten Lernfahrten vor.
           </p>
 
           <div class="intro-actions" data-anim="fade-up" data-anim-delay="0.28">
-            <a href="/kontakt" class="btn btn-primary btn-lg btn-magnetic">
+            <a href={bookingUrl(Astro.url.pathname)} class="btn btn-primary btn-lg btn-magnetic">
               VKU-Platz anfragen
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
@@ -131,9 +134,9 @@ const breadcrumbSchema = {
             <span class="fact-note">meist auf 4 Lektionen verteilt</span>
           </li>
           <li class="fact-card" data-accent="teal" data-anim="fade-up" data-anim-delay="0.18">
-            <span class="fact-num"><span data-count="2">2</span></span>
-            <span class="fact-label">Jahre gültig</span>
-            <span class="fact-note">offizielle VKU-Bestätigung</span>
+            <span class="fact-num" aria-hidden="true">∞</span>
+            <span class="fact-label">Unbefristet gültig</span>
+            <span class="fact-note">Kurse seit 1. Januar 2021</span>
           </li>
           <li class="fact-card" data-accent="red" data-anim="fade-up" data-anim-delay="0.26">
             <span class="fact-num"><span data-count="5">5</span></span>
@@ -143,7 +146,7 @@ const breadcrumbSchema = {
           <li class="fact-card" data-accent="gold" data-anim="fade-up" data-anim-delay="0.34">
             <span class="fact-num fact-num-text">Kat. B</span>
             <span class="fact-label">Pflicht für Lernfahrende</span>
-            <span class="fact-note">vor der praktischen Prüfung</span>
+            <span class="fact-note">ab 2027 vor der Theorieprüfung</span>
           </li>
         </ul>
       </div>
@@ -159,9 +162,9 @@ const breadcrumbSchema = {
           8 Stunden, 4 starke Module
         </h2>
         <p class="section-lead" data-anim="fade-up" data-anim-delay="0.16">
-          Der VKU ist gesetzlich in vier Themenblöcke gegliedert. Bei Antonio
-          Marino bauen sie logisch aufeinander auf – vom Menschen über das
-          Fahrzeug bis zur Verantwortung im Verkehr.
+          Antonio führt dich durch vier Themenbereiche. Ab 2027 lernst du auch,
+          wann Fahrassistenten helfen, was dich beim Fahren motiviert und wie
+          deine Ausbildung bis zur Prüfung abläuft.
         </p>
       </div>
 
@@ -193,8 +196,9 @@ const breadcrumbSchema = {
           <p class="eyebrow">Voraussetzungen</p>
           <h2 id="req-heading">Bist du bereit für den VKU?</h2>
           <p class="req-lead">
-            Der VKU ist dein Theorie-Baustein auf dem Weg zum Führerausweis.
-            Du brauchst nur wenig, um loszulegen – den Rest bringen wir dir bei.
+            Für die Reihenfolge zählt, ob du die Basistheorieprüfung bereits vor
+            dem Jahreswechsel 2026/27 bestanden hast.
+            <a href="https://www.astra.admin.ch/de/verkehrsregeln-2027"><u>Zur Übergangsregelung beim ASTRA</u></a>
           </p>
         </div>
 
@@ -229,7 +233,7 @@ const breadcrumbSchema = {
             offiziellen Bestätigung. Frag jetzt unverbindlich an.
           </p>
           <div class="price-actions">
-            <a href="/kontakt" class="btn btn-cta btn-lg btn-magnetic">
+            <a href={bookingUrl(Astro.url.pathname)} class="btn btn-cta btn-lg btn-magnetic">
               Jetzt anfragen
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>

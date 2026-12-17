@@ -1,4 +1,5 @@
 ---
+import { bookingUrl } from '@data/booking';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Hero from '@components/Hero.astro';
 import CTASection from '@components/CTASection.astro';
@@ -68,12 +69,7 @@ const serviceSchema = {
     '@type': 'Offer',
     priceCurrency: 'CHF',
     availability: 'https://schema.org/InStock',
-    url: `${company.url}/kontakt`,
-  },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: reviews.ratingValue,
-    reviewCount: reviews.reviewCount,
+    url: `${company.url}/kontakt/`,
   },
 };
 
@@ -82,8 +78,8 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: company.url },
-    { '@type': 'ListItem', position: 2, name: 'Leistungen', item: `${company.url}/leistungen` },
-    { '@type': 'ListItem', position: 3, name: 'Prüfungsvorbereitung', item: `${company.url}/fahrpruefung` },
+    { '@type': 'ListItem', position: 2, name: 'Leistungen', item: `${company.url}/leistungen/` },
+    { '@type': 'ListItem', position: 3, name: 'Prüfungsvorbereitung', item: `${company.url}/fahrpruefung/` },
   ],
 };
 ---
@@ -218,7 +214,7 @@ const breadcrumbSchema = {
             wie viele Lektionen du wirklich brauchst – und nennen dir einen
             fairen Preis ohne Überraschungen.
           </p>
-          <a href="/kontakt" class="btn btn-cta btn-lg btn-magnetic pc-btn">
+          <a href={bookingUrl(Astro.url.pathname)} class="btn btn-cta btn-lg btn-magnetic pc-btn">
             Jetzt anfragen
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>

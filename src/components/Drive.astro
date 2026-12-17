@@ -1,0 +1,60 @@
+---
+import { Image } from 'astro:assets';
+import cupra from '../assets/images/cupra-studio.png';
+import pass from '../assets/images/alpenpass.png';
+import { priceList } from '@data/site';
+import { bookingUrl } from '@data/booking';
+import Arrow from './Arrow.astro';
+---
+<section class="showroom">
+  <div class="landscape" aria-hidden="true">
+    <Image src={pass} widths={[800,1200,1600,1942]} sizes="(max-width: 760px) 170vw, 100vw" alt="" loading="lazy" quality={79} format="webp" />
+  </div>
+  <div class="track" aria-hidden="true"></div>
+  <div class="container composition">
+    <div class="copy" data-anim="fade-up">
+      <p class="eyebrow">Fahrstunden mit Antonio</p>
+      <h2 class="display">Dein<br />Tempo<em>.</em></h2>
+      <p class="subtitle">45 oder 75 Minuten am Steuer. Du wählst die Dauer deiner Lektion, ab CHF {priceList[0].price}.</p>
+      <a class="btn btn-primary btn-lg" href={bookingUrl('fahrstunden')}>Probelektion buchen <Arrow /></a>
+    </div>
+    <div class="vehicle" data-anim="fade-up">
+      <Image src={cupra} widths={[520,800,1160,1500,1792]} sizes="(max-width: 760px) 100vw, (min-width: 1560px) 990px, 63vw" alt="Weisser Cupra Born der Fahrschule Antonio Marino mit Schweizer Lernfahrschild" loading="lazy" quality={89} format="webp" />
+    </div>
+  </div>
+</section>
+<style>
+  .showroom { position: relative; isolation: isolate; overflow: clip; background: var(--paper); }
+  .composition { display: grid; grid-template-columns: 36% 64%; align-items: center; padding-block: clamp(4rem,7vw,9rem); }
+  .landscape { position: absolute; inset: 0; z-index: -2; }
+  .landscape img {
+    height: 100%; width: 100%; object-fit: cover; object-position: 72% center;
+    mask-image: linear-gradient(transparent,black 20%,black 76%,transparent),linear-gradient(to right,transparent 18%,black 65%);
+    mask-composite: intersect;
+  }
+  .track {
+    position: absolute; width: 90%; height: 22%; bottom: 18%; right: 0; z-index: -1;
+    background: linear-gradient(transparent 14%,#dc281a 14% 31%,transparent 31% 41%,#de291a 41% 83%,transparent 83%);
+    transform-origin: right center; transform: skewY(-8deg) scaleY(.36);
+    mask-image: linear-gradient(90deg, transparent 23%, black 60%);
+  }
+  .vehicle { position: relative; width: 111%; margin-inline: -6% -5%; }
+  .vehicle img { width: 100%; filter: drop-shadow(0 10px 8px rgb(30 22 20 / .12)); }
+  .vehicle::before {
+    content:''; position: absolute; left: 4%; bottom: 7%; width: 93%; height: 12%;
+    background: #14120f; border-radius: 50%; transform: rotate(-2deg); filter: blur(15px); opacity: .54;
+  }
+  .copy { z-index: 1; }
+  .display { font-size: min(10vw,155px); }
+  .subtitle { font-size: clamp(1rem,1.32vw,1.4rem); color: #41413e; letter-spacing: -.023em; line-height: 1.48; max-width: min(29vw,34ch); margin-block: clamp(18px,2.4vw,32px); }
+  @media (max-width:760px) {
+    .composition { grid-template-columns: 1fr; padding-block: 3.2rem 2.25rem; }
+    .display { font-size: min(19vw,100px); }
+    .subtitle { max-width: 31ch; }
+    .vehicle { margin-top: 1.25rem; }
+    .vehicle::before { filter: blur(8px); }
+    .landscape { inset: 15% 0 0; }
+    .landscape img { mask-image: linear-gradient(transparent,black 46%,black 87%,transparent),linear-gradient(135deg,transparent 34%,black 72%); }
+    .track { height: 12%; bottom: 10%; }
+  }
+</style>

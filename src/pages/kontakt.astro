@@ -83,10 +83,10 @@ const contactSchema = {
         </div>
 
         <!-- Form -->
-        <div class="contact-form-wrapper reveal reveal-delay-1">
+        <div id="anfrage" class="contact-form-wrapper reveal reveal-delay-1">
           <div class="contact-form-card glass">
             <h3 style="margin-bottom: var(--sp-5);">Anfrage senden</h3>
-            <form id="contact-form" class="contact-form" novalidate>
+            <form id="contact-form" class="contact-form" method="post" action="/api/contact">
               <div class="form-row">
                 <div class="form-group">
                   <label for="name">Name *</label>
@@ -123,12 +123,12 @@ const contactSchema = {
               </div>
 
               <!-- Cloudflare Turnstile -->
-              <div class="cf-turnstile" data-sitekey="0x4AAAAAAD3ol_GOIr8J9hj7" data-theme="dark"></div>
+              <div class="cf-turnstile" data-sitekey="0x4AAAAAAD3ol_GOIr8J9hj7" data-theme="light" data-size="flexible"></div>
 
               <div class="form-group">
                 <label class="checkbox-label">
                   <input type="checkbox" id="privacy" name="privacy" required />
-                  <span>Ich habe die <a href="/datenschutz" style="color: var(--c-accent);">Datenschutzerklärung</a> gelesen und stimme zu.</span>
+                  <span>Ich habe die <a href="/datenschutz/" style="color: var(--c-accent);">Datenschutzerklärung</a> gelesen und stimme zu.</span>
                 </label>
               </div>
 
@@ -148,9 +148,10 @@ const contactSchema = {
 <style>
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.22fr);
   gap: var(--sp-10);
   align-items: start;
+  gap: clamp(24px,4vw,64px);
 }
 
 .contact-method {
@@ -315,18 +316,40 @@ const contactSchema = {
     padding: var(--sp-5);
   }
 }
+.contact-method { border-bottom: 1px solid var(--c-border); border-radius: 0; padding-inline: 0; }
+.contact-value { overflow-wrap: anywhere; font-size: clamp(.95rem, 1.6vw, 1.5rem); }
+.contact-icon { border-radius: 50%; }
+.contact-form-card { padding: clamp(16px,3.1vw,48px); }
+.form-group input:focus-visible, .form-group select:focus-visible, .form-group textarea:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.form-group :is(input,textarea,select) { min-width: 0; }
+#privacy { width: 20px !important; height: 20px; flex-shrink: 0; }
+.cf-turnstile { overflow-x: auto; }
+@media (max-width: 950px) {
+  .contact-grid { grid-template-columns: minmax(0,1fr); }
+  .form-row { grid-template-columns: 1fr; }
+  .contact-form-wrapper { order: -1; }
+}
+@media (max-width: 399px) {
+  .contact-form-card { margin-inline: calc(-1 * var(--gutter)); border-inline: none; border-radius: 0; padding-inline: 10px; }
+}
 </style>
 
 <!-- Cloudflare Turnstile Script -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
 <script>
-const form = document.getElementById('contact-form');
-const status = document.getElementById('form-status');
-const submitBtn = document.getElementById('submit-btn');
+const form = document.querySelector<HTMLFormElement>('#contact-form')!;
+const selection = form.querySelector<HTMLSelectElement>('#service')!;
+const course = new URLSearchParams(location.search).get('kurs');
+if (!selection.value && course && [...selection.options].some(option => option.value === course)) {
+  selection.value = course;
+}
+const status = document.getElementById('form-status')!;
+const submitBtn = document.querySelector<HTMLButtonElement>('#submit-btn')!;
 
 form?.addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (submitBtn.disabled) return;
   status.className = 'form-status';
   status.textContent = '';
   submitBtn.classList.add('loading');
@@ -341,6 +364,7 @@ form?.addEventListener('submit', async (e) => {
     return;
   }
 
+  submitBtn.disabled = true;
   try {
     // Submit to Cloudflare Function
     const response = await fetch('/api/contact', {
@@ -358,15 +382,17 @@ form?.addEventListener('submit', async (e) => {
 
     if (response.ok) {
       status.className = 'form-status success';
-      status.textContent = '✅ Anfrage gesendet! Antonio meldet sich innerhalb von 24 Stunden bei dir.';
+      status.textContent = 'Anfrage gesendet! Antonio meldet sich innerhalb von 24 Stunden bei dir.';
       form.reset();
     } else {
       throw new Error('Server error');
     }
   } catch (err) {
     status.className = 'form-status error';
-    status.textContent = '❌ Etwas ist schiefgelaufen. Bitte versuche es telefonisch: 078 826 10 61';
+    status.textContent = 'Etwas ist schiefgelaufen. Bitte versuche es telefonisch: 078 826 10 61';
   } finally {
+    submitBtn.disabled = false;
+    (window as Window & { turnstile?: { reset(): void } }).turnstile?.reset();
     submitBtn.classList.remove('loading');
   }
 });

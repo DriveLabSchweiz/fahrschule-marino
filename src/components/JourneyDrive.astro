@@ -7,11 +7,11 @@
 */
 const stations = [
   { key: 'start',       frac: 0,    badge: '🚦', title: 'Start',               text: 'Bereit? Steig ein — wir fahren gemeinsam los Richtung Führerschein.', href: null,                       cta: 'Losfahren' },
-  { key: 'nothelfer',   frac: 0.22, badge: '1',  title: 'Nothelferkurs',       text: '10 Stunden Erste Hilfe am Unfallort — Pflicht vor dem Lernfahrausweis.', href: '/nothelferkurs',          cta: 'Weiterfahren' },
-  { key: 'theorie',     frac: 0.45, badge: '2',  title: 'Theorie & VKU',       text: 'Theorieprüfung bestehen, dann 8 Stunden Verkehrskundeunterricht in kleinen Gruppen.', href: '/verkehrskundeunterricht', cta: 'Weiterfahren' },
-  { key: 'fahrstunden', frac: 0.66, badge: '3',  title: 'Fahrstunden',         text: 'Mit Antonio ans Steuer — in deinem Tempo, deiner Sprache, mit Abholservice. Welche Route zuerst?', href: '/fahrstunden',  cta: null, fork: true },
-  { key: 'pruefung',    frac: 0.86, badge: '4',  title: 'Praktische Prüfung',  text: 'Wir fahren die echten Prüfungsrouten und üben typische Manöver — bis du sicher bist.', href: '/fahrpruefung',      cta: 'Ans Ziel fahren' },
-  { key: 'ziel',        frac: 1,    badge: '🎉', title: 'Führerschein!',       text: 'Geschafft. Zeit für die Freiheit auf vier Rädern — wir freuen uns auf dich.', href: '/kontakt',                cta: 'Probelektion buchen' },
+  { key: 'nothelfer',   frac: 0.22, badge: '1',  title: 'Nothelferkurs',       text: '10 Stunden Erste Hilfe am Unfallort — Pflicht vor dem Lernfahrausweis.', href: '/nothelferkurs/',          cta: 'Weiterfahren' },
+  { key: 'theorie',     frac: 0.45, badge: '2',  title: 'VKU & Theorie',       text: 'Ab 1. Januar 2027 besuchst du vor der Theorieprüfung 8 Stunden Verkehrskundeunterricht in kleinen Gruppen.', href: '/verkehrskundeunterricht/', cta: 'Weiterfahren' },
+  { key: 'fahrstunden', frac: 0.66, badge: '3',  title: 'Fahrstunden',         text: 'Mit Antonio ans Steuer — in deinem Tempo, deiner Sprache, mit Abholservice. Welche Route zuerst?', href: '/fahrstunden/',  cta: null, fork: true },
+  { key: 'pruefung',    frac: 0.86, badge: '4',  title: 'Praktische Prüfung',  text: 'Wir fahren die echten Prüfungsrouten und üben typische Manöver — bis du sicher bist.', href: '/fahrpruefung/',      cta: 'Ans Ziel fahren' },
+  { key: 'ziel',        frac: 1,    badge: '🎉', title: 'Führerschein!',       text: 'Geschafft. Zeit für die Freiheit auf vier Rädern — wir freuen uns auf dich.', href: '/kontakt/',                cta: 'Probelektion buchen' },
 ];
 const roadPath = 'M 360 1030 C 250 940, 540 880, 470 750 C 410 640, 180 600, 270 470 C 340 360, 560 360, 450 230 C 405 175, 360 150, 360 80';
 ---
@@ -100,7 +100,7 @@ const roadPath = 'M 360 1030 C 250 940, 540 880, 470 750 C 410 640, 180 600, 270
               </div>
             ) : (
               <div class="jd-actions">
-                <a class="btn btn-primary btn-lg btn-magnetic" href={s.href || '/kontakt'}>{s.cta || 'Termin buchen'} →</a>
+                <a class="btn btn-primary btn-lg btn-magnetic" href={s.href || '/kontakt/'}>{s.cta || 'Termin buchen'} →</a>
                 <button type="button" class="jd-restart" data-restart>Nochmal fahren ↻</button>
               </div>
             )}

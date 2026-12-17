@@ -2,10 +2,10 @@
 # Format: old-path  new-path  status_code
 
 # Alte Performance-/Content-Seiten
-/fahrunterricht/            /fahrstunden           301
-/elementor-753/             /blog                  301
-/elementor-779/              /blog                  301
-/hallo-welt/                /blog                  301
+/fahrunterricht/            /fahrstunden/           301
+/elementor-753/             /blog/                  301
+/elementor-779/              /blog/                  301
+/hallo-welt/                /blog/                  301
 
 # Cloudflare Pages bedient diese Verzeichnisse nativ mit trailing slash.
 # Die alten Regeln bleiben zur Dokumentation erhalten, sind aber deaktiviert,
@@ -28,8 +28,5 @@
 /wp-content/                 /              301
 /wp-includes/                /              301
 
-# Security headers und spezial-routen
-/api/*                       /.netlify/functions/api/:splat 200
-
-# 404 fallback
-/*                          /404.html          404
+# Kontaktanfragen werden von functions/api/contact.ts verarbeitet.
+# Cloudflare Pages verwendet die gebaute /404.html nativ für unbekannte URLs.

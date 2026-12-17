@@ -6,7 +6,9 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "check:seo": "npm run build && npm run audit:seo"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
@@ -15,6 +17,9 @@
     "astro": "^7.4.2",
     "gsap": "^3.15.0",
     "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "parse5": "^7.3.0"
   },
   "engines": {
     "node": ">=22.23.4"

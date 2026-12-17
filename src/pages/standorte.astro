@@ -1,5 +1,7 @@
 ---
+import { responsiveImage } from '@data/images';
 import BaseLayout from '@layouts/BaseLayout.astro';
+import PlaceFinder from '@components/PlaceFinder.astro';
 import Hero from '@components/Hero.astro';
 import CTASection from '@components/CTASection.astro';
 import {
@@ -39,7 +41,7 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: company.url },
-    { '@type': 'ListItem', position: 2, name: 'Standorte', item: `${company.url}/standorte` },
+    { '@type': 'ListItem', position: 2, name: 'Standorte', item: `${company.url}/standorte/` },
   ],
 };
 
@@ -52,7 +54,7 @@ const itemListSchema = {
     '@type': 'ListItem',
     position: i + 1,
     name: `Fahrschule ${loc.name}`,
-    url: `${company.url}/fahrschule-${loc.slug}`,
+    url: `${company.url}/fahrschule-${loc.slug}/`,
   })),
 };
 
@@ -61,7 +63,7 @@ const placeSchemas = physicalLocations.map((loc) => ({
   '@context': 'https://schema.org',
   '@type': 'Place',
   name: `Fahrschule Antonio Marino – ${loc.name}`,
-  url: `${company.url}/fahrschule-${loc.slug}`,
+  url: `${company.url}/fahrschule-${loc.slug}/`,
   address: {
     '@type': 'PostalAddress',
     streetAddress: loc.address.street,
@@ -80,7 +82,7 @@ const placeSchemas = physicalLocations.map((loc) => ({
 
 <BaseLayout
   title="Standorte | Fahrschule Antonio Marino"
-  description="Alle Standorte der Fahrschule Antonio Marino: Lachen, Buttikon, Ziegelbrücke, Zürich, Uznach, Rapperswil-Jona und über 20 weitere Orte in den Kantonen SZ, SG, GL & ZH – mit Abholservice in der ganzen Region."
+  description="Fahrschule Antonio Marino in Lachen, Zürich, Rapperswil-Jona und Umgebung. Finde deinen Treffpunkt und erfahre mehr über Fahrstunden mit Abholservice."
   schema={[breadcrumbSchema, itemListSchema, ...placeSchemas]}
 >
   <Hero
@@ -91,6 +93,8 @@ const placeSchemas = physicalLocations.map((loc) => ({
     backgroundVariant="minimal"
     showCTA={false}
   />
+
+  <div class="container lookup"><PlaceFinder /></div>
 
   <!-- ══ STATS-STREIFEN ══════════════════════════════════════════════ -->
   <section class="stats-strip" aria-label="Standorte auf einen Blick">
@@ -143,7 +147,7 @@ const placeSchemas = physicalLocations.map((loc) => ({
               data-anim-delay={(0.06 * i).toFixed(2)}
             >
               <a
-                href={`/fahrschule-${loc.slug}`}
+                href={`/fahrschule-${loc.slug}/`}
                 class="loc-link"
                 aria-label={`Fahrschule ${loc.name} – Standort ansehen`}
               >
@@ -176,10 +180,8 @@ const placeSchemas = physicalLocations.map((loc) => ({
       <div class="pickup-inner">
         <figure class="pickup-media" data-anim="slide-right">
           <img
-            src="/antonio-hero-alt.jpeg"
-            alt="Antonio Marino mit seinem modernen, gepflegten Fahrschulauto in der Region"
-            width="800"
-            height="600"
+            {...await responsiveImage('/antonio-hero-alt.jpeg', '(max-width: 900px) 90vw, 45vw')}
+            alt="Antonio Marino neben seinem weissen Cupra Born mit Marino-Beschriftung"
             loading="lazy"
             decoding="async"
           />
@@ -224,11 +226,11 @@ const placeSchemas = physicalLocations.map((loc) => ({
           </ul>
 
           <div class="pickup-actions" data-anim="fade-up" data-anim-delay="0.22">
-            <a href="/kontakt" class="btn btn-primary btn-lg btn-magnetic">
+            <a href="/kontakt/" class="btn btn-primary btn-lg btn-magnetic">
               Treffpunkt vereinbaren
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
-            <a href="/preise" class="btn btn-ghost btn-lg">
+            <a href="/preise/" class="btn btn-ghost btn-lg">
               Preise ansehen
             </a>
           </div>
@@ -262,7 +264,7 @@ const placeSchemas = physicalLocations.map((loc) => ({
             <ul class="loc-chips" role="list">
               {group.locations.map((loc) => (
                 <li>
-                  <a href={`/fahrschule-${loc.slug}`} class="loc-chip">
+                  <a href={`/fahrschule-${loc.slug}/`} class="loc-chip">
                     <span class="chip-pin" aria-hidden="true">
                       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                     </span>
@@ -296,6 +298,7 @@ const placeSchemas = physicalLocations.map((loc) => ({
 </BaseLayout>
 
 <style>
+.lookup:has(search:not([hidden])) { padding-block: 2rem; }
 /* ── Abschnitts-Kopf (zentriert) ───────────────────────────────────── */
 .section-head {
   max-width: 720px;
@@ -753,6 +756,7 @@ const placeSchemas = physicalLocations.map((loc) => ({
 /* ── Endlos-Laufband aller Orte ────────────────────────────────────── */
 .loc-marquee {
   position: relative;
+  overflow: hidden;
   width: 100%;
   margin-top: var(--sp-10);
   padding-block: var(--sp-3);

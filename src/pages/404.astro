@@ -1,0 +1,15 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Hero from '@components/Hero.astro';
+---
+
+<BaseLayout title="Seite nicht gefunden" description="Diese Seite ist nicht verfügbar. Hier findest du Fahrstunden, Preise und Kontakt zur Fahrschule Antonio Marino." canonical="/404.html" noindex>
+  <Hero eyebrow="Fehler 404" title="Hier geht es" titleHighlight="nicht weiter." subtitle="Die gesuchte Seite wurde verschoben oder ist nicht vorhanden. Über die folgenden Links kommst du wieder ans Ziel." backgroundVariant="minimal" showCTA={false} />
+  <section class="section">
+    <div class="container" style="display: flex; flex-wrap: wrap; gap: 1rem;">
+      <a href="/" class="btn btn-primary">Zur Startseite</a>
+      <a href="/fahrstunden/" class="btn btn-ghost">Fahrstunden</a>
+      <a href="/kontakt/" class="btn btn-ghost">Kontakt aufnehmen</a>
+    </div>
+  </section>
+</BaseLayout>

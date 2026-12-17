@@ -1,0 +1,4410 @@
+{
+  "dateienVorher": {
+    "styles": [],
+    "models": [
+      "models/amt.glb",
+      "models/bus.glb",
+      "models/cupra-born-marino.glb",
+      "models/nothelfer.glb",
+      "models/optiker.glb",
+      "models/phone.glb",
+      "models/vku.glb"
+    ],
+    "originals": [
+      "antonio-driving.jpeg",
+      "antonio-hero-alt.jpeg",
+      "antonio-hero.jpeg",
+      "antonio-marino-portrait.jpeg",
+      "antonio-portrait-2.jpeg",
+      "antonio-portrait.jpeg",
+      "car-illustration.svg",
+      "drivelab-partner.jpg",
+      "favicon.svg",
+      "hero-bg.jpg",
+      "logo-marino-emblem.png",
+      "logo-marino-wordmark-red.png",
+      "logo.png",
+      "og-default.jpg",
+      "og-default.png"
+    ]
+  },
+  "dateienNachher": {
+    "styles": [],
+    "models": [
+      "models/amt.glb",
+      "models/bus.glb",
+      "models/cupra-born-marino.glb",
+      "models/nothelfer.glb",
+      "models/optiker.glb",
+      "models/phone.glb",
+      "models/vku.glb"
+    ],
+    "originals": [
+      "antonio-driving.jpeg",
+      "antonio-hero-alt.jpeg",
+      "antonio-hero.jpeg",
+      "antonio-marino-portrait.jpeg",
+      "antonio-portrait-2.jpeg",
+      "antonio-portrait.jpeg",
+      "car-illustration.svg",
+      "drivelab-partner.jpg",
+      "favicon.svg",
+      "hero-bg.jpg",
+      "logo-marino-emblem.png",
+      "logo-marino-wordmark-red.png",
+      "logo.png",
+      "og-default.jpg",
+      "og-default.png"
+    ]
+  },
+  "seiten": [
+    {
+      "route": "/404.html",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero hero-minimal ",
+          "section"
+        ],
+        "headings": [
+          "Hier geht es nicht weiter.",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 9,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero compact",
+          "section"
+        ],
+        "headings": [
+          "Hier geht es nicht weiter.",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 24,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/agb/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "section"
+        ],
+        "headings": [
+          "Allgemeine Geschäftsbedingungen",
+          "Prüfungsanmeldung und Prüfungsreife",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 9,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "section"
+        ],
+        "headings": [
+          "Allgemeine Geschäftsbedingungen",
+          "Prüfungsanmeldung und Prüfungsreife",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 24,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/blog/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero hero-minimal ",
+          "section",
+          "cta-section cta-compact"
+        ],
+        "headings": [
+          "Deine Fahrausbildung.",
+          "Vorbereitung auf die praktische Fahrprüfung",
+          "Was kosten Fahrstunden bei Antonio Marino?",
+          "VKU: Inhalte und Ablauf",
+          "Bereit für deine erste Fahrstunde?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 12,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero compact",
+          "section",
+          "cta-section cta-compact"
+        ],
+        "headings": [
+          "Deine Fahrausbildung.",
+          "Vorbereitung auf die praktische Fahrprüfung",
+          "Was kosten Fahrstunden bei Antonio Marino?",
+          "VKU: Inhalte und Ablauf",
+          "Bereit für deine erste Fahrstunde?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 28,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/datenschutz/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "section"
+        ],
+        "headings": [
+          "Datenschutzerklärung",
+          "1. Einleitung",
+          "2. Verantwortliche Stelle",
+          "3. Erhebung und Speicherung personenbezogener Daten",
+          "4. Kontaktformular und Spam-Schutz",
+          "5. Weitergabe von Daten",
+          "6. Ihre Rechte",
+          "7. Hosting",
+          "8. Cookies",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 9,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "section"
+        ],
+        "headings": [
+          "Datenschutzerklärung",
+          "1. Einleitung",
+          "2. Verantwortliche Stelle",
+          "3. Erhebung und Speicherung personenbezogener Daten",
+          "4. Kontaktformular und Spam-Schutz",
+          "5. Weitergabe von Daten",
+          "6. Ihre Rechte",
+          "7. Hosting",
+          "8. Cookies",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 24,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrpruefung/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section intro-section",
+          "section ablauf-section",
+          "section errors-section",
+          "section req-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Besteh die Prüfung. Beim ersten Mal.",
+          "Sicher zur bestandenen Prüfung",
+          "Dein Weg zur Prüfung – in vier Schritten",
+          "Standort­bestimmung",
+          "Gezieltes Routen­training",
+          "Prüfungs­simulation",
+          "Prüfungstag",
+          "Häufige Prüfungsmängel – und wie wir sie vermeiden",
+          "Unzureichender Schulterblick",
+          "Falsches Abstands­gefühl",
+          "Übersehene Vortritts­schilder",
+          "Unsicheres Anfahren am Berg",
+          "Voraussetzungen",
+          "Bereit für die Prüfung?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-driving | Antonio Marino am Steuer seines Fahrschulautos – konzentriert auf der Prüfungsroute",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 20,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section intro-section",
+          "section ablauf-section",
+          "section errors-section",
+          "section req-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Besteh die Prüfung. Beim ersten Mal.",
+          "Sicher zur bestandenen Prüfung",
+          "Dein Weg zur Prüfung – in vier Schritten",
+          "Standort­bestimmung",
+          "Gezieltes Routen­training",
+          "Prüfungs­simulation",
+          "Prüfungstag",
+          "Häufige Prüfungsmängel – und wie wir sie vermeiden",
+          "Unzureichender Schulterblick",
+          "Falsches Abstands­gefühl",
+          "Übersehene Vortritts­schilder",
+          "Unsicheres Anfahren am Berg",
+          "Voraussetzungen",
+          "Bereit für die Prüfung?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-driving | Antonio Marino am Steuer seines Fahrschulautos – konzentriert auf der Prüfungsroute",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 36,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-altendorf/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Altendorf",
+          "Willkommen bei der Fahrschule Antonio Marino in Altendorf",
+          "Was wir in Altendorf anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Altendorf",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Altendorf?",
+          "FAQ Fahrschule Altendorf",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Altendorf",
+          "Willkommen bei der Fahrschule Antonio Marino in Altendorf",
+          "Was wir in Altendorf anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Altendorf",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Altendorf?",
+          "FAQ Fahrschule Altendorf",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-benken/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Benken",
+          "Willkommen bei der Fahrschule Antonio Marino in Benken",
+          "Was wir in Benken anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Benken",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Benken?",
+          "FAQ Fahrschule Benken",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Benken",
+          "Willkommen bei der Fahrschule Antonio Marino in Benken",
+          "Was wir in Benken anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Benken",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Benken?",
+          "FAQ Fahrschule Benken",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-buttikon/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Buttikon",
+          "Willkommen bei der Fahrschule Antonio Marino in Buttikon",
+          "Was wir in Buttikon anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Buttikon",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Buttikon?",
+          "FAQ Fahrschule Buttikon",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Buttikon",
+          "Willkommen bei der Fahrschule Antonio Marino in Buttikon",
+          "Was wir in Buttikon anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Buttikon",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Buttikon?",
+          "FAQ Fahrschule Buttikon",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-duebendorf/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Dübendorf",
+          "Willkommen bei der Fahrschule Antonio Marino in Dübendorf",
+          "Was wir in Dübendorf anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Dübendorf",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Dübendorf?",
+          "FAQ Fahrschule Dübendorf",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 30,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Dübendorf",
+          "Willkommen bei der Fahrschule Antonio Marino in Dübendorf",
+          "Was wir in Dübendorf anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Dübendorf",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Dübendorf?",
+          "FAQ Fahrschule Dübendorf",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 46,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-freienbach/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Freienbach",
+          "Willkommen bei der Fahrschule Antonio Marino in Freienbach",
+          "Was wir in Freienbach anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Freienbach",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Freienbach?",
+          "FAQ Fahrschule Freienbach",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Freienbach",
+          "Willkommen bei der Fahrschule Antonio Marino in Freienbach",
+          "Was wir in Freienbach anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Freienbach",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Freienbach?",
+          "FAQ Fahrschule Freienbach",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-glarus/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Glarus",
+          "Willkommen bei der Fahrschule Antonio Marino in Glarus",
+          "Was wir in Glarus anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Glarus",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Glarus?",
+          "FAQ Fahrschule Glarus",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Glarus",
+          "Willkommen bei der Fahrschule Antonio Marino in Glarus",
+          "Was wir in Glarus anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Glarus",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Glarus?",
+          "FAQ Fahrschule Glarus",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-hurden/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Hurden",
+          "Willkommen bei der Fahrschule Antonio Marino in Hurden",
+          "Was wir in Hurden anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Hurden",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Hurden?",
+          "FAQ Fahrschule Hurden",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Hurden",
+          "Willkommen bei der Fahrschule Antonio Marino in Hurden",
+          "Was wir in Hurden anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Hurden",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Hurden?",
+          "FAQ Fahrschule Hurden",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-kaltbrunn/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Kaltbrunn",
+          "Willkommen bei der Fahrschule Antonio Marino in Kaltbrunn",
+          "Was wir in Kaltbrunn anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Kaltbrunn",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Kaltbrunn?",
+          "FAQ Fahrschule Kaltbrunn",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 30,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Kaltbrunn",
+          "Willkommen bei der Fahrschule Antonio Marino in Kaltbrunn",
+          "Was wir in Kaltbrunn anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Kaltbrunn",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Kaltbrunn?",
+          "FAQ Fahrschule Kaltbrunn",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 46,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-lachen/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Lachen SZ",
+          "Willkommen bei der Fahrschule Antonio Marino in Lachen",
+          "Was wir in Lachen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Lachen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Lachen?",
+          "FAQ Fahrschule Lachen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Lachen SZ",
+          "Willkommen bei der Fahrschule Antonio Marino in Lachen",
+          "Was wir in Lachen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Lachen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Lachen?",
+          "FAQ Fahrschule Lachen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-mollis/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Mollis",
+          "Willkommen bei der Fahrschule Antonio Marino in Mollis",
+          "Was wir in Mollis anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Mollis",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Mollis?",
+          "FAQ Fahrschule Mollis",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 31,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Mollis",
+          "Willkommen bei der Fahrschule Antonio Marino in Mollis",
+          "Was wir in Mollis anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Mollis",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Mollis?",
+          "FAQ Fahrschule Mollis",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 47,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-netstal/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Netstal",
+          "Willkommen bei der Fahrschule Antonio Marino in Netstal",
+          "Was wir in Netstal anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Netstal",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Netstal?",
+          "FAQ Fahrschule Netstal",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 31,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Netstal",
+          "Willkommen bei der Fahrschule Antonio Marino in Netstal",
+          "Was wir in Netstal anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Netstal",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Netstal?",
+          "FAQ Fahrschule Netstal",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 47,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-niederurnen/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Niederurnen",
+          "Willkommen bei der Fahrschule Antonio Marino in Niederurnen",
+          "Was wir in Niederurnen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Niederurnen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Niederurnen?",
+          "FAQ Fahrschule Niederurnen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Niederurnen",
+          "Willkommen bei der Fahrschule Antonio Marino in Niederurnen",
+          "Was wir in Niederurnen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Niederurnen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Niederurnen?",
+          "FAQ Fahrschule Niederurnen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-pfaeffikon-sz/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Pfäffikon SZ",
+          "Willkommen bei der Fahrschule Antonio Marino in Pfäffikon SZ",
+          "Was wir in Pfäffikon SZ anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Pfäffikon SZ",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Pfäffikon SZ?",
+          "FAQ Fahrschule Pfäffikon SZ",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Pfäffikon SZ",
+          "Willkommen bei der Fahrschule Antonio Marino in Pfäffikon SZ",
+          "Was wir in Pfäffikon SZ anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Pfäffikon SZ",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Pfäffikon SZ?",
+          "FAQ Fahrschule Pfäffikon SZ",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-rapperswil-jona/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Rapperswil-Jona",
+          "Willkommen bei der Fahrschule Antonio Marino in Rapperswil",
+          "Was wir in Rapperswil anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Rapperswil",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Rapperswil?",
+          "FAQ Fahrschule Rapperswil",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Rapperswil-Jona",
+          "Willkommen bei der Fahrschule Antonio Marino in Rapperswil",
+          "Was wir in Rapperswil anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Rapperswil",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Rapperswil?",
+          "FAQ Fahrschule Rapperswil",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-rueti-zh/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Rüti ZH",
+          "Willkommen bei der Fahrschule Antonio Marino in Rüti",
+          "Was wir in Rüti anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Rüti",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Rüti?",
+          "FAQ Fahrschule Rüti",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 29,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Rüti ZH",
+          "Willkommen bei der Fahrschule Antonio Marino in Rüti",
+          "Was wir in Rüti anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Rüti",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Rüti?",
+          "FAQ Fahrschule Rüti",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 45,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-schmerikon/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Schmerikon",
+          "Willkommen bei der Fahrschule Antonio Marino in Schmerikon",
+          "Was wir in Schmerikon anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Schmerikon",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Schmerikon?",
+          "FAQ Fahrschule Schmerikon",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Schmerikon",
+          "Willkommen bei der Fahrschule Antonio Marino in Schmerikon",
+          "Was wir in Schmerikon anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Schmerikon",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Schmerikon?",
+          "FAQ Fahrschule Schmerikon",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-siebnen/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Siebnen",
+          "Willkommen bei der Fahrschule Antonio Marino in Siebnen",
+          "Was wir in Siebnen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Siebnen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Siebnen?",
+          "FAQ Fahrschule Siebnen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Siebnen",
+          "Willkommen bei der Fahrschule Antonio Marino in Siebnen",
+          "Was wir in Siebnen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Siebnen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Siebnen?",
+          "FAQ Fahrschule Siebnen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-tuggen/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Tuggen",
+          "Willkommen bei der Fahrschule Antonio Marino in Tuggen",
+          "Was wir in Tuggen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Tuggen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Tuggen?",
+          "FAQ Fahrschule Tuggen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 31,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Tuggen",
+          "Willkommen bei der Fahrschule Antonio Marino in Tuggen",
+          "Was wir in Tuggen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Tuggen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Tuggen?",
+          "FAQ Fahrschule Tuggen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 47,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-uster/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Uster",
+          "Willkommen bei der Fahrschule Antonio Marino in Uster",
+          "Was wir in Uster anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Uster",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Uster?",
+          "FAQ Fahrschule Uster",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 30,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Uster",
+          "Willkommen bei der Fahrschule Antonio Marino in Uster",
+          "Was wir in Uster anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Uster",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Uster?",
+          "FAQ Fahrschule Uster",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 46,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-uznach/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Uznach",
+          "Willkommen bei der Fahrschule Antonio Marino in Uznach",
+          "Was wir in Uznach anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Uznach",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Uznach?",
+          "FAQ Fahrschule Uznach",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Uznach",
+          "Willkommen bei der Fahrschule Antonio Marino in Uznach",
+          "Was wir in Uznach anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Uznach",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Uznach?",
+          "FAQ Fahrschule Uznach",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-wald-zh/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Wald ZH",
+          "Willkommen bei der Fahrschule Antonio Marino in Wald",
+          "Was wir in Wald anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Wald",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Wald?",
+          "FAQ Fahrschule Wald",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 30,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Wald ZH",
+          "Willkommen bei der Fahrschule Antonio Marino in Wald",
+          "Was wir in Wald anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Wald",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Wald?",
+          "FAQ Fahrschule Wald",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 46,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-wangener/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Wangen SZ",
+          "Willkommen bei der Fahrschule Antonio Marino in Wangen",
+          "Was wir in Wangen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Wangen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Wangen?",
+          "FAQ Fahrschule Wangen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Wangen SZ",
+          "Willkommen bei der Fahrschule Antonio Marino in Wangen",
+          "Was wir in Wangen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Wangen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Wangen?",
+          "FAQ Fahrschule Wangen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-weesen/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Weesen",
+          "Willkommen bei der Fahrschule Antonio Marino in Weesen",
+          "Was wir in Weesen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Weesen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Weesen?",
+          "FAQ Fahrschule Weesen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Weesen",
+          "Willkommen bei der Fahrschule Antonio Marino in Weesen",
+          "Was wir in Weesen anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Weesen",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Weesen?",
+          "FAQ Fahrschule Weesen",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-wetzikon/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Wetzikon",
+          "Willkommen bei der Fahrschule Antonio Marino in Wetzikon",
+          "Was wir in Wetzikon anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Wetzikon",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Wetzikon?",
+          "FAQ Fahrschule Wetzikon",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 31,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Wetzikon",
+          "Willkommen bei der Fahrschule Antonio Marino in Wetzikon",
+          "Was wir in Wetzikon anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Wetzikon",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Wetzikon?",
+          "FAQ Fahrschule Wetzikon",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 47,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-wollerau/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Wollerau",
+          "Willkommen bei der Fahrschule Antonio Marino in Wollerau",
+          "Was wir in Wollerau anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Wollerau",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Wollerau?",
+          "FAQ Fahrschule Wollerau",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Wollerau",
+          "Willkommen bei der Fahrschule Antonio Marino in Wollerau",
+          "Was wir in Wollerau anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Wollerau",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Wollerau?",
+          "FAQ Fahrschule Wollerau",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-ziegelbruecke/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Ziegelbrücke",
+          "Willkommen bei der Fahrschule Antonio Marino in Ziegelbrücke",
+          "Was wir in Ziegelbrücke anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Ziegelbrücke",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Ziegelbrücke?",
+          "FAQ Fahrschule Ziegelbrücke",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Ziegelbrücke",
+          "Willkommen bei der Fahrschule Antonio Marino in Ziegelbrücke",
+          "Was wir in Ziegelbrücke anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Ziegelbrücke",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Ziegelbrücke?",
+          "FAQ Fahrschule Ziegelbrücke",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrschule-zuerich/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Zürich",
+          "Willkommen bei der Fahrschule Antonio Marino in Zürich",
+          "Was wir in Zürich anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Zürich",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Zürich?",
+          "FAQ Fahrschule Zürich",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 32,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section-sm trust-strip-section",
+          "section",
+          "section",
+          "section price-teaser-section",
+          "section why-here-section",
+          "cta-section ",
+          "faq-section",
+          "section nearby-section"
+        ],
+        "headings": [
+          "Fahren lernen in Zürich",
+          "Willkommen bei der Fahrschule Antonio Marino in Zürich",
+          "Was wir in Zürich anbieten",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Faire Preise, keine Überraschungen",
+          "Sparpakete & Intensivkurse",
+          "Lokale Expertise, die den Unterschied macht",
+          "Strassenkenntnis Zürich",
+          "Abholservice",
+          "5 Sprachen",
+          "Flexible Zeiten",
+          "Bereit für deine erste Fahrstunde in Zürich?",
+          "FAQ Fahrschule Zürich",
+          "Auch bei dir um die Ecke",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-hero | Antonio Marino neben dem weissen Fahrschulauto mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/fahrstunden/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section",
+          "section lesson-section",
+          "section trust-section",
+          "section process-section",
+          "section price-teaser",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Fahrstunden, die Spass machen.",
+          "Dein Weg vom Anfänger zum sicheren Fahrer",
+          "Was du lernst",
+          "So läuft eine Fahrstundebei Antonio ab",
+          "Kurzes Briefing",
+          "Üben in der Praxis",
+          "Direktes Feedback",
+          "Plan für nächstes Mal",
+          "Fahrstunden, bei denen duwirklich vorankommst",
+          "Immer derselbe Fahrlehrer",
+          "Flexible Zeiten",
+          "Abholservice inklusive",
+          "Lokale Prüfungsrouten",
+          "Vom Kennenlernen bis zur Prüfung",
+          "Kennenlernen",
+          "Niveau-Check",
+          "Gezieltes Training",
+          "Prüfungsvorbereitung",
+          "Faire Preise pro Lektion –ohne versteckte Kosten",
+          "Bereit für deine erste Fahrstunde?",
+          "Häufige Fragen zu Fahrstunden",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-driving | Antonio Marino am Steuer seines modernen Fahrschulautos",
+          "antonio-driving | Antonio Marino am Steuer des weissen Cupra Born mit Fahrschul-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 24,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section",
+          "section lesson-section",
+          "section trust-section",
+          "section process-section",
+          "section price-teaser",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Fahrstunden, die Spass machen.",
+          "Dein Weg vom Anfänger zum sicheren Fahrer",
+          "Was du lernst",
+          "So läuft eine Fahrstundebei Antonio ab",
+          "Kurzes Briefing",
+          "Üben in der Praxis",
+          "Direktes Feedback",
+          "Plan für nächstes Mal",
+          "Fahrstunden, bei denen duwirklich vorankommst",
+          "Immer derselbe Fahrlehrer",
+          "Flexible Zeiten",
+          "Abholservice inklusive",
+          "Lokale Prüfungsrouten",
+          "Vom Kennenlernen bis zur Prüfung",
+          "Kennenlernen",
+          "Niveau-Check",
+          "Gezieltes Training",
+          "Prüfungsvorbereitung",
+          "Faire Preise pro Lektion –ohne versteckte Kosten",
+          "Bereit für deine erste Fahrstunde?",
+          "Häufige Fragen zu Fahrstunden",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-driving | Antonio Marino am Steuer seines modernen Fahrschulautos",
+          "antonio-driving | Antonio Marino am Steuer des weissen Cupra Born mit Fahrschul-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 40,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/impressum/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "section"
+        ],
+        "headings": [
+          "Impressum",
+          "Angaben gemäss Art. 49 AVG",
+          "Adresse",
+          "Weitere Standorte",
+          "Haftungsausschluss",
+          "Urheberrechte",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 9,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "section"
+        ],
+        "headings": [
+          "Impressum",
+          "Angaben gemäss Art. 49 AVG",
+          "Adresse",
+          "Weitere Standorte",
+          "Haftungsausschluss",
+          "Urheberrechte",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 24,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "journey3d",
+          "section fleet-section",
+          "section learn-section",
+          "section services-section",
+          "section locations-section",
+          "section local-seo",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Steigein—AntoniobringtdichzurAutoprüfung.",
+          "Steig ein",
+          "Nothelferkurs",
+          "Sehtest",
+          "Theorie lernen",
+          "Theorieprüfung",
+          "Verkehrskunde (VKU)",
+          "Motorrad-Grundkurs",
+          "Fahrstunden",
+          "Praktische Prüfung",
+          "Fahrstunden mit Antonio",
+          "Praktische Prüfung",
+          "Führerschein!",
+          "Deine Fahrt zum Führerschein.",
+          "Steig ein",
+          "Nothelferkurs",
+          "Sehtest",
+          "Theorie lernen",
+          "Theorieprüfung",
+          "Verkehrskunde (VKU)",
+          "Gabelung: Motorrad oder Auto?",
+          "🏍️ Motorrad",
+          "🚗 Auto",
+          "Führerschein!",
+          "Lernen im modernen Fahrschulauto.",
+          "Fähigkeiten, die dufürs Leben brauchst.",
+          "Anfahren & Bremsen",
+          "Parkieren",
+          "Kreisverkehr",
+          "Gangwechsel",
+          "Spurwechsel",
+          "Vorausschauend fahren",
+          "Alles aus einer Hand.",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "6 Standorte.27 Orte. Eine Fahrschule.",
+          "Lachen SZ",
+          "Buttikon",
+          "Ziegelbrücke",
+          "Zürich",
+          "Uznach",
+          "Rapperswil-Jona",
+          "Fahrschule in der Region Lachen, Zürich und Rapperswil-Jona",
+          "Bereit für deine erste Fahrstunde?",
+          "Häufige Fragen",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "canvas | 3D-Fahrt durch eine nächtliche Stadt: vom Bus über Nothelferkurs, Sehtest, Theorie und Prüfung bis zur Wahl zwischen Motorrad und Auto und zum Führerschein.",
+          "antonio-driving | Antonio Marino am Steuer des weissen Cupra Born mit Fahrschul-Beschriftung",
+          "antonio-hero-alt | Antonio Marino neben seinem weissen Cupra Born mit Marino-Beschriftung",
+          "antonio-portrait-2 | Antonio Marino sitzt lächelnd am Steuer seines Fahrschulautos",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 37,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "drive is-on-stage",
+          "section services-section",
+          "showroom",
+          "section fleet-section",
+          "section learn-section",
+          "section locations-section",
+          "section region",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Fahren lernen.",
+          "Dein Weg zum Führerschein.",
+          "Dein Bus wartet.",
+          "An Bord.",
+          "Erste Hilfe.",
+          "Sehtest.",
+          "Theorie lernen.",
+          "Dein VKU.",
+          "Theorieprüfung.",
+          "Deine Wahl.",
+          "Dein erster Start.",
+          "Auf die Strasse.",
+          "Spurwechsel.",
+          "Letzte Kurve.",
+          "In den Sattel.",
+          "Balance finden.",
+          "Durch die Kurve.",
+          "Letzte Kurve.",
+          "Bestanden.",
+          "Deine Freiheit.",
+          "Alles aus einer Hand.",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "DeinTempo.",
+          "Mit Antonioim Cupra Born.",
+          "Sicher fahren.Ein Leben lang.",
+          "Anfahren & Bremsen",
+          "Parkieren",
+          "Kreisverkehr",
+          "Gangwechsel",
+          "Spurwechsel",
+          "Vorausschauend fahren",
+          "6 Standorte. 27 Orte.Eine Fahrschule.",
+          "Lachen SZ",
+          "Buttikon",
+          "Ziegelbrücke",
+          "Zürich",
+          "Uznach",
+          "Rapperswil-Jona",
+          "Fahrschule in der Region Lachen, Zürich und Rapperswil-Jona",
+          "Bereit für deine erste Fahrstunde?",
+          "Häufige Fragen",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "see | Der weisse Fahrschul-Cupra auf einer Nachtfahrt am Zürichsee",
+          "video | ",
+          "canvas | ",
+          "zuerich | Blick über die Lichter Zürichs zum See",
+          "video | ",
+          "haltestelle | Am Zürichsee wartet der Bus mit dem Ziel Führerschein. Die vordere Tür steht offen.",
+          "lenkrad | Vom Fahrersitz des Cupra aus auf die beleuchtete Strasse",
+          "video | ",
+          "tunnel | Der weisse Cupra Born unter den Lichtern eines Tunnels",
+          "video | ",
+          "pass | Eine kurvige Passstrasse bei Sonnenaufgang über dem See",
+          "video | ",
+          "alpenpass | ",
+          "cupra-studio | Weisser Cupra Born der Fahrschule Antonio Marino mit Schweizer Lernfahrschild",
+          "antonio-driving | Antonio Marino am Steuer des weissen Cupra Born mit Fahrschul-Beschriftung",
+          "antonio-hero-alt | Antonio Marino neben seinem weissen Cupra Born mit Marino-Beschriftung",
+          "antonio-portrait-2 | Antonio Marino sitzt lächelnd am Steuer seines Fahrschulautos",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 117,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/kontakt/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero hero-minimal ",
+          "section"
+        ],
+        "headings": [
+          "Kontaktiere Antonio.",
+          "Direkter Draht",
+          "Unsere Standorte",
+          "Anfrage senden",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 12,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero compact",
+          "section"
+        ],
+        "headings": [
+          "Kontaktiere Antonio.",
+          "Direkter Draht",
+          "Unsere Standorte",
+          "Anfrage senden",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 27,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/kontrollfahrt/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  ",
+          "section intro-section",
+          "section ablauf-section",
+          "section training-section",
+          "section req-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Ausländischer Ausweis? Kein Problem.",
+          "Souverän durch die Kontrollfahrt",
+          "In vier Schritten zur Kontrollfahrt",
+          "Erstgespräch & Einschätzung",
+          "Schweizer Regeln & Eigenheiten",
+          "Praxis auf typischen Routen",
+          "Kontrollfahrt mit Sicherheit",
+          "Das üben wir gemeinsam",
+          "Schweizer Verkehrsregeln",
+          "Vortritt & Signalisation",
+          "Tempolimits",
+          "Fahrtechnische Manöver",
+          "Vorausschauend fahren",
+          "Typische Prüfungsrouten",
+          "Voraussetzungen",
+          "Kontrollfahrt vorbereiten?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 22,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero",
+          "section intro-section",
+          "section ablauf-section",
+          "section training-section",
+          "section req-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Ausländischer Ausweis? Kein Problem.",
+          "Souverän durch die Kontrollfahrt",
+          "In vier Schritten zur Kontrollfahrt",
+          "Erstgespräch & Einschätzung",
+          "Schweizer Regeln & Eigenheiten",
+          "Praxis auf typischen Routen",
+          "Kontrollfahrt mit Sicherheit",
+          "Das üben wir gemeinsam",
+          "Schweizer Verkehrsregeln",
+          "Vortritt & Signalisation",
+          "Tempolimits",
+          "Fahrtechnische Manöver",
+          "Vorausschauend fahren",
+          "Typische Prüfungsrouten",
+          "Voraussetzungen",
+          "Kontrollfahrt vorbereiten?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 38,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/leistungen/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "section hero-sm",
+          "section",
+          "section pricing-section",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Alles für deinenFührerschein.",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Transparente Preise",
+          "Fahrlektion 45 Min",
+          "Fahrlektion 75 Min",
+          "Intensivblock 3 Lektionen",
+          "Intensivblock 4 Lektionen",
+          "Kurse auf Anfrage",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Motorradgrundkurs",
+          "Bereit für deine erste Fahrstunde?",
+          "Häufige Fragen zu Preisen & Leistungen",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 21,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero compact",
+          "section",
+          "section pricing-section",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Alles für deinen Führerschein.",
+          "Fahrstunden",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Prüfungsvorbereitung",
+          "Kontrollfahrt-Vorbereitung",
+          "Motorradgrundkurs",
+          "Transparente Preise",
+          "Fahrlektion 45 Min",
+          "Fahrlektion 75 Min",
+          "Intensivblock 3 Lektionen",
+          "Intensivblock 4 Lektionen",
+          "Kurse auf Anfrage",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Motorradgrundkurs",
+          "Bereit für deine erste Fahrstunde?",
+          "Häufige Fragen zu Preisen & Leistungen",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 37,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/motorradgrundkurs/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  ",
+          "section intro-section",
+          "section skills-section",
+          "section ablauf-section",
+          "section req-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Auf zwei Rädern unterwegs.",
+          "Die Basis für sicheres Motorradfahren",
+          "Das lernst du auf dem Gelände",
+          "Bremsen",
+          "Kurvenfahren",
+          "Anfahren",
+          "Ausweichen",
+          "Balance & Langsamfahrt",
+          "Blicktechnik",
+          "Dein Grundkurs – Schritt für Schritt",
+          "Anmeldung & Termine",
+          "Theorie & Vorbereitung",
+          "Fahrtechnik auf dem Gelände",
+          "Bestätigung & nächster Schritt",
+          "Voraussetzungen",
+          "Bereit für den Töff-Grundkurs?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 22,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero",
+          "section intro-section",
+          "section skills-section",
+          "section ablauf-section",
+          "section req-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Auf zwei Rädern unterwegs.",
+          "Die Basis für sicheres Motorradfahren",
+          "Das lernst du auf dem Gelände",
+          "Bremsen",
+          "Kurvenfahren",
+          "Anfahren",
+          "Ausweichen",
+          "Balance & Langsamfahrt",
+          "Blicktechnik",
+          "Dein Grundkurs – Schritt für Schritt",
+          "Anmeldung & Termine",
+          "Theorie & Vorbereitung",
+          "Fahrtechnik auf dem Gelände",
+          "Bestätigung & nächster Schritt",
+          "Voraussetzungen",
+          "Bereit für den Töff-Grundkurs?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 38,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/nothelferkurs/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  ",
+          "section nh-intro",
+          "section step-section",
+          "section req-section",
+          "section price-section",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Erste Hilfe, die zählt.",
+          "Dein erster Schritt zum Führerausweis",
+          "10 Stunden, die du nie vergisst",
+          "Unfallstelle absichern",
+          "Notruf & Alarmierung",
+          "Retten & lagern",
+          "Lebensrettende Massnahmen",
+          "Wunden & typische Verletzungen",
+          "Wer kann teilnehmen?",
+          "Keine Vorkenntnisse nötig",
+          "Vor dem Lernfahrausweis",
+          "Für jedes Alter geeignet",
+          "Inklusive Unterlagen & Zertifikat",
+          "Nothelferkurs buchen",
+          "Häufige Fragen zum Nothelferkurs",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 24,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero",
+          "section nh-intro",
+          "section step-section",
+          "section req-section",
+          "section price-section",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Erste Hilfe, die zählt.",
+          "Dein erster Schritt zum Führerausweis",
+          "10 Stunden, die du nie vergisst",
+          "Unfallstelle absichern",
+          "Notruf & Alarmierung",
+          "Retten & lagern",
+          "Lebensrettende Massnahmen",
+          "Wunden & typische Verletzungen",
+          "Wer kann teilnehmen?",
+          "Keine Vorkenntnisse nötig",
+          "Vor dem Lernfahrausweis",
+          "Für jedes Alter geeignet",
+          "Inklusive Unterlagen & Zertifikat",
+          "Nothelferkurs buchen",
+          "Häufige Fragen zum Nothelferkurs",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 40,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/preise/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero hero-minimal ",
+          "section-sm trust-strip-section",
+          "section lessons-section",
+          "section abos-section",
+          "section courses-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Faire Preise, echte Zahlen.",
+          "Lektionen, die zu dir passen",
+          "Fahrlektion 45 Min",
+          "Fahrlektion 75 Min",
+          "Intensivblock 3 Lektionen",
+          "Intensivblock 4 Lektionen",
+          "Mehr Lektionen, weniger zahlen",
+          "10er-Abo",
+          "15er-Abo",
+          "Intensivkurs S",
+          "Intensivkurs M",
+          "Intensivkurs L",
+          "Pflichtkurse & Spezialangebote",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Motorradgrundkurs",
+          "Bereit, durchzustarten?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 12,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero compact",
+          "section-sm trust-strip-section",
+          "section lessons-section",
+          "section abos-section",
+          "section courses-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Faire Preise, echte Zahlen.",
+          "Lektionen, die zu dir passen",
+          "Fahrlektion 45 Min",
+          "Fahrlektion 75 Min",
+          "Intensivblock 3 Lektionen",
+          "Intensivblock 4 Lektionen",
+          "Mehr Lektionen, weniger zahlen",
+          "10er-Abo",
+          "15er-Abo",
+          "Intensivkurs S",
+          "Intensivkurs M",
+          "Intensivkurs L",
+          "Pflichtkurse & Spezialangebote",
+          "Verkehrskundeunterricht (VKU)",
+          "Nothelferkurs",
+          "Motorradgrundkurs",
+          "Bereit, durchzustarten?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 28,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/standorte/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero hero-minimal ",
+          "stats-strip",
+          "section main-loc-section",
+          "section pickup-section",
+          "section ext-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Wo wir unterrichten.",
+          "Mit fester Adresse bei dir vor Ort",
+          "Lachen SZ",
+          "Buttikon",
+          "Ziegelbrücke",
+          "Zürich",
+          "Uznach",
+          "Rapperswil-Jona",
+          "Wir kommen zu dir –in der ganzen Region",
+          "Über 21 weitere Orte mit Abholservice",
+          "SZ Kanton Schwyz 8 Orte",
+          "SG Kanton St. Gallen 4 Orte",
+          "GL Kanton Glarus 4 Orte",
+          "ZH Kanton Zürich 5 Orte",
+          "Dein Ort nicht dabei?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-hero-alt | Antonio Marino neben seinem weissen Cupra Born mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 48,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero compact",
+          "stats-strip",
+          "section main-loc-section",
+          "section pickup-section",
+          "section ext-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Wo wir unterrichten.",
+          "Mit fester Adresse bei dir vor Ort",
+          "Lachen SZ",
+          "Buttikon",
+          "Ziegelbrücke",
+          "Zürich",
+          "Uznach",
+          "Rapperswil-Jona",
+          "Wir kommen zu dir –in der ganzen Region",
+          "Über 21 weitere Orte mit Abholservice",
+          "SZ Kanton Schwyz 8 Orte",
+          "SG Kanton St. Gallen 4 Orte",
+          "GL Kanton Glarus 4 Orte",
+          "ZH Kanton Zürich 5 Orte",
+          "Dein Ort nicht dabei?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "alpenpass | ",
+          "logo-marino-emblem | ",
+          "antonio-hero-alt | Antonio Marino neben seinem weissen Cupra Born mit Marino-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 93,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/ueber-uns/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section story-section",
+          "trust-strip",
+          "section values-section",
+          "section languages-section",
+          "section car-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Mehr als nur ein Fahrlehrer.",
+          "Dein Fahrlehrer mit Leidenschaft",
+          "Sechs Versprechen, ein vertrautes Gesicht",
+          "Persönliche Betreuung",
+          "Fünf Sprachen",
+          "Lokale Expertise",
+          "Flexibel & abgeholt",
+          "DriveLab-Partner",
+          "Geduld & Freude",
+          "Lernen ohne Sprachbarriere",
+          "Ein gepflegtes Fahrzeug, das dir Sicherheit gibt",
+          "Lust, Antonio kennenzulernen?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-portrait | Antonio Marino, Fahrlehrer und Inhaber, freundlich lächelnd im Fahrschulauto",
+          "logo-marino-emblem | ",
+          "antonio-portrait-2 | Antonio Marino sitzt lächelnd am Steuer seines Fahrschulautos",
+          "antonio-driving | Antonio Marino am Steuer des weissen Cupra Born mit Fahrschul-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 22,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero portrait has-photo",
+          "section story-section",
+          "trust-strip",
+          "section values-section",
+          "section languages-section",
+          "section car-section",
+          "cta-section "
+        ],
+        "headings": [
+          "Mehr als nur ein Fahrlehrer.",
+          "Dein Fahrlehrer mit Leidenschaft",
+          "Sechs Versprechen, ein vertrautes Gesicht",
+          "Persönliche Betreuung",
+          "Fünf Sprachen",
+          "Lokale Expertise",
+          "Flexibel & abgeholt",
+          "DriveLab-Partner",
+          "Geduld & Freude",
+          "Lernen ohne Sprachbarriere",
+          "Ein gepflegtes Fahrzeug, das dir Sicherheit gibt",
+          "Lust, Antonio kennenzulernen?",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-portrait | Antonio Marino, Fahrlehrer und Inhaber, freundlich lächelnd im Fahrschulauto",
+          "logo-marino-emblem | ",
+          "antonio-portrait-2 | Antonio Marino sitzt lächelnd am Steuer seines Fahrschulautos",
+          "antonio-driving | Antonio Marino am Steuer des weissen Cupra Born mit Fahrschul-Beschriftung",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 38,
+        "backgrounds": []
+      }
+    },
+    {
+      "route": "/verkehrskundeunterricht/",
+      "vorher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero  has-image",
+          "section vku-intro",
+          "section module-section",
+          "section req-section",
+          "section price-section",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Verkehrskunde- unterricht.",
+          "Mehr Sicherheit, bevor du richtig durchstartest",
+          "8 Stunden, 4 starke Module",
+          "Der Mensch im Verkehr",
+          "Mensch & Fahrzeug",
+          "Verkehrsumfeld & Partner",
+          "Umwelt & Verantwortung",
+          "Bist du bereit für den VKU?",
+          "Gültiger Lernfahrausweis",
+          "Vor der praktischen Prüfung",
+          "Keine Vorkenntnisse nötig",
+          "Faire Preise, kleine Gruppen",
+          "VKU-Platz sichern",
+          "Häufige Fragen zum VKU",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino Logo",
+          "logo-marino-emblem | ",
+          "antonio-driving | Antonio Marino am Steuer seines Fahrschulautos – erfahrener Dozent für den Verkehrskundeunterricht",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 24,
+        "backgrounds": []
+      },
+      "nachher": {
+        "lang": "de-CH",
+        "sections": [
+          "hero has-photo",
+          "section vku-intro",
+          "section module-section",
+          "section req-section",
+          "section price-section",
+          "cta-section ",
+          "faq-section"
+        ],
+        "headings": [
+          "Verkehrskunde- unterricht.",
+          "Mehr Sicherheit, bevor du richtig durchstartest",
+          "8 Stunden, 4 starke Module",
+          "Der Mensch im Verkehr",
+          "Mensch & Fahrzeug",
+          "Verkehrsumfeld & Partner",
+          "Umwelt & Verantwortung",
+          "Bist du bereit für den VKU?",
+          "Ab 1. Januar 2027",
+          "Theorie schon bestanden?",
+          "Kurs bis Ende 2026",
+          "Keine Vorkenntnisse nötig",
+          "Faire Preise, kleine Gruppen",
+          "VKU-Platz sichern",
+          "Häufige Fragen zum VKU",
+          "Leistungen",
+          "Standorte",
+          "Kontakt",
+          "Rechtliches"
+        ],
+        "media": [
+          "logo | Fahrschule Antonio Marino",
+          "logo-marino-emblem | ",
+          "antonio-driving | Antonio Marino am Steuer seines Fahrschulautos – erfahrener Dozent für den Verkehrskundeunterricht",
+          "logo-marino-emblem | Fahrschule Antonio Marino",
+          "logo | Fahrschule Antonio Marino Logo",
+          "drivelab-partner | Offizieller DriveLab-Partner"
+        ],
+        "og": [
+          "https://fahrschule-marino.ch/og-default.jpg"
+        ],
+        "svg": 41,
+        "backgrounds": []
+      }
+    }
+  ]
+}

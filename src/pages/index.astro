@@ -1,5 +1,10 @@
 ---
+import { responsiveImage } from '@data/images';
 import BaseLayout from '@layouts/BaseLayout.astro';
+import Arrow from '@components/Arrow.astro';
+import PlaceFinder from '@components/PlaceFinder.astro';
+import { bookingUrl } from '@data/booking';
+import Drive from '@components/Drive.astro';
 import Journey3D from '@components/Journey3D.astro';
 import CTASection from '@components/CTASection.astro';
 import FAQ from '@components/FAQ.astro';
@@ -15,12 +20,12 @@ const homeFAQ = [
 
 // What you learn — with proper Swiss terminology
 const learnSkills = [
-  { icon: '🚗', title: 'Anfahren & Bremsen', desc: 'Kupplungstechnik (nur Handschalter), sicheres Anfahren am Berg und controlled braking.' },
-  { icon: '🅿️', title: 'Parkieren', desc: 'Seitwärts parkieren, vorwärts einparkieren, rückwärts parkieren — bis es sitzt.' },
-  { icon: '🔄', title: 'Kreisverkehr', desc: 'Einfahren, ausfahren, richtige Spurwahl im Kreisverkehr — keine Angst mehr vor kreisförmigem Verkehr.' },
-  { icon: '⚙️', title: 'Gangwechsel', desc: 'Flüssige Gangwechsel, richtiges Schalten bergauf und bergab, Motorbremse nutzen.' },
-  { icon: '↔️', title: 'Spurwechsel', desc: 'Schulterblick, Spiegelcheck, sicheres Wechseln auf der Autobahn und im Stadtverkehr.' },
-  { icon: '🛣️', title: 'Vorausschauend fahren', desc: 'Verkehrssituationen lesen, früh reagieren, defensiv und umweltbewusst fahren.' },
+  { title: 'Anfahren & Bremsen', desc: 'Sicheres Anfahren am Berg, dosiertes Beschleunigen und kontrolliertes Bremsen.' },
+  { title: 'Parkieren', desc: 'Seitwärts, vorwärts und rückwärts parkieren, bis es sitzt.' },
+  { title: 'Kreisverkehr', desc: 'Die richtige Spur wählen, sicher einfahren und die passende Ausfahrt nehmen.' },
+  { title: 'Gangwechsel', desc: 'Beim handgeschalteten Auto lernst du, bergauf und bergab flüssig zu schalten und die Motorbremse zu nutzen.' },
+  { title: 'Spurwechsel', desc: 'Schulterblick, Spiegelcheck, sicheres Wechseln auf der Autobahn und im Stadtverkehr.' },
+  { title: 'Vorausschauend fahren', desc: 'Verkehrssituationen lesen, früh reagieren, defensiv und umweltbewusst fahren.' },
 ];
 
 // Icons for services
@@ -35,241 +40,209 @@ const serviceIcons: Record<string, string> = {
 ---
 
 <BaseLayout
-  title={`Fahrschule Antonio Marino | Fahrstunden in Lachen, Zürich & Region`}
-  description="Fahrschule Antonio Marino – Fahrstunden, VKU, Nothelferkurs und Prüfungsvorbereitung in Lachen, Zürich, Rapperswil-Jona und Umgebung. Erfahrener Fahrlehrer, 5 Sprachen, flexible Zeiten. Jetzt anrufen: 078 826 10 61."
+  title="Fahrschule in Lachen & Region | Antonio Marino"
+  description="Fahrstunden mit Antonio Marino in Lachen, Zürich und Rapperswil-Jona. Persönlicher Unterricht in 5 Sprachen, Abholservice und Prüfungsvorbereitung."
 >
-  <!-- ============ INTERACTIVE 3D JOURNEY — the ride IS the hero ============ -->
   <Journey3D />
 
-  <!-- ============ FLEET — Dein Fahrschulauto ============ -->
-  <section class="section fleet-section">
+  <section id="angebote" class="section services-section" tabindex="-1">
     <div class="container">
-      <p class="eyebrow" data-anim="fade-up">Dein Fahrschulauto</p>
-      <h2 data-anim="fade-up" style="margin-bottom: 1rem;">
-        Lernen im modernen <span class="gradient-text">Fahrschulauto.</span>
-      </h2>
-      <p class="text-muted" data-anim="fade-up" style="font-size: 1.1rem; max-width: 600px; margin-bottom: 3rem;">
-        Gepflegt, sicher und modern — und immer am vereinbarten Treffpunkt. So macht Fahrenlernen Spass.
-      </p>
-
-      <div class="fleet-gallery">
-        <figure class="fleet-shot fleet-shot-lg" data-anim="fade-up">
-          <img src="/antonio-driving.jpeg" alt="Fahrstunde im Fahrschulauto von Antonio Marino" width="1600" height="900" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="fleet-shot" data-anim="fade-up">
-          <img src="/antonio-hero-alt.jpeg" alt="Das Fahrschulauto der Fahrschule Antonio Marino" width="800" height="600" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="fleet-shot" data-anim="fade-up">
-          <img src="/antonio-portrait-2.jpeg" alt="Antonio Marino, dein Fahrlehrer" width="800" height="600" loading="lazy" decoding="async" />
-        </figure>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Leistungen</p>
+          <h2 class="display">Alles aus <em>einer Hand.</em></h2>
+        </div>
+        <a class="btn btn-dark" href="/preise/">Preise & Pakete <Arrow /></a>
       </div>
-
-      <div style="text-align: center; margin-top: 3rem;" data-anim="fade-up">
-        <a href="/kontakt" class="btn btn-primary btn-lg btn-magnetic">
-          Probelektion buchen
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ WHAT YOU LEARN ============ -->
-  <section class="section learn-section">
-    <div class="container">
-      <p class="eyebrow" data-anim="fade-up">Was du lernst</p>
-      <h2 data-anim="fade-up" style="margin-bottom: 1rem;">
-        Fähigkeiten, die du<br>fürs <span class="gradient-text">Leben</span> brauchst.
-      </h2>
-      <p class="text-muted" data-anim="fade-up" style="font-size: 1.1rem; max-width: 600px; margin-bottom: 4rem;">
-        Nicht nur für die Prüfung — sondern für ein Leben lang sicheres Fahren.
-      </p>
-
-      <div class="learn-grid">
-        {learnSkills.map((skill) => (
-          <div class="learn-card" data-anim="fade-up">
-            <span class="learn-icon">{skill.icon}</span>
-            <h4>{skill.title}</h4>
-            <p>{skill.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ SERVICES ============ -->
-  <section class="section services-section">
-    <div class="container">
-      <p class="eyebrow" data-anim="fade-up">Leistungen</p>
-      <h2 data-anim="fade-up" style="margin-bottom: 4rem;">
-        Alles aus <span class="gradient-text">einer Hand.</span>
-      </h2>
-      <div class="services-grid">
-        {services.map((service) => (
-          <a href={`/${service.slug}`} class="service-card" data-anim="fade-up">
-            <div class="service-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" set:html={serviceIcons[service.icon] || serviceIcons.car} />
-            </div>
+      <div class="services">
+        {services.map(service => (
+          <a href={'/' + service.slug + '/'} class="service" data-anim="fade-up">
+            <svg aria-hidden="true" class="service-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" set:html={serviceIcons[service.icon] || serviceIcons.car} />
             <h3>{service.name}</h3>
             <p>{service.description}</p>
-            {service.duration && <span class="service-duration">⏱ {service.duration}</span>}
+            <span class="micro">{service.duration}</span>
+            <span class="direction"><Arrow /></span>
           </a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- ============ LOCATIONS ============ -->
-  <section class="section locations-section">
-    <div class="container">
-      <p class="eyebrow" data-anim="fade-up">Standorte</p>
-      <h2 data-anim="fade-up" style="margin-bottom: 1rem;">
-        6 Standorte.<br><span class="gradient-text">27 Orte.</span> Eine Fahrschule.
-      </h2>
-      <p class="text-muted" data-anim="fade-up" style="font-size: 1.1rem; max-width: 600px; margin-bottom: 3rem;">
-        Von Lachen bis Zürich, von Ziegelbrücke bis Rapperswil — wir sind in deiner Nähe.
-      </p>
-      <div class="locations-grid">
-        {physicalLocations.map((loc) => (
-          <a href={`/fahrschule-${loc.slug}`} class="location-card" data-anim="fade-up">
-            <span class="location-pin">📍</span>
-            <div>
-              <h4>{loc.name}</h4>
-              <p>{loc.address.street || loc.address.city}</p>
-              <p class="loc-zip">{loc.address.zip} {loc.address.city}</p>
-            </div>
-            <span class="loc-arrow">→</span>
-          </a>
-        ))}
-      </div>
-      <div style="text-align: center; margin-top: 3rem;" data-anim="fade-up">
-        <a href="/standorte" class="btn btn-ghost btn-lg">Alle 27 Standorte ansehen</a>
-      </div>
-    </div>
-  </section>
+  <Drive />
 
-  <!-- ============ LOCAL SEO ============ -->
-  <section class="section local-seo">
+  <section class="section fleet-section">
     <div class="container">
-      <div data-anim="fade-up">
-        <h2 style="margin-bottom: 2rem; text-align: center; font-size: 1.75rem;">
-          Fahrschule in der Region Lachen, Zürich und Rapperswil-Jona
-        </h2>
-        <p class="text-muted" style="max-width: 800px; margin-inline: auto; text-align: center; margin-bottom: 2rem; line-height: 1.8;">
-          Die Fahrschule Antonio Marino ist deine Adresse für Fahrstunden, Verkehrskundeunterricht und Nothelferkurse im Kanton Schwyz, St. Gallen, Glarus und Zürich. Mit 6 Hauptstandorten in Lachen, Buttikon, Ziegelbrücke, Zürich, Uznach und Rapperswil-Jona sowie über 20 weiteren bedienten Orten sind wir immer in deiner Nähe. Ob du in Lachen SZ, Pfäffikon SZ, Wollerau, Siebnen, Schmerikon, Uznach, Benken, Kaltbrunn, Altendorf, Freienbach, Hurden oder Tuggen wohnst – wir holen dich ab und bringen dich sicher zum Führerschein. Auch im Kanton Zürich, in Dübendorf, Uster, Wetzikon oder Rüti, sowie im Glarnerland in Glarus, Niederurnen, Netstal oder Mollis sind wir für dich da.
-        </p>
-        <div class="seo-chips">
-          <a href="/fahrschule-lachen">Fahrschule Lachen</a>
-          <a href="/fahrschule-zuerich">Fahrschule Zürich</a>
-          <a href="/fahrschule-rapperswil-jona">Fahrschule Rapperswil-Jona</a>
-          <a href="/fahrschule-buttikon">Fahrschule Buttikon</a>
-          <a href="/fahrschule-uznach">Fahrschule Uznach</a>
-          <a href="/fahrschule-ziegelbruecke">Fahrschule Ziegelbrücke</a>
-          <a href="/fahrschule-pfaeffikon-sz">Fahrschule Pfäffikon SZ</a>
-          <a href="/fahrschule-wollerau">Fahrschule Wollerau</a>
-          <a href="/fahrschule-siebnen">Fahrschule Siebnen</a>
-          <a href="/fahrschule-glarus">Fahrschule Glarus</a>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Dein Fahrschulauto</p>
+          <h2 class="display">Mit Antonio<br /><em>im Cupra Born.</em></h2>
+        </div>
+        <div class="intro">
+          <p>Du lernst in einem modernen, gepflegten Fahrschulauto. Antonio holt dich am vereinbarten Treffpunkt ab und erklärt dir die ersten Schritte im Cockpit.</p>
+          <a class="story-link" href="/ueber-uns/">Antonio kennenlernen <Arrow /></a>
         </div>
       </div>
+      <div class="fleet-gallery">
+        <figure class="fleet-shot" data-anim="fade-up">
+          <img {...await responsiveImage('/antonio-driving.jpeg', '(max-width: 768px) 90vw, 60vw')} alt="Antonio Marino am Steuer des weissen Cupra Born mit Fahrschul-Beschriftung" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="fleet-shot" data-anim="fade-up">
+          <img {...await responsiveImage('/antonio-hero-alt.jpeg', '(max-width: 768px) 90vw, 50vw')} alt="Antonio Marino neben seinem weissen Cupra Born mit Marino-Beschriftung" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="fleet-shot" data-anim="fade-up">
+          <img {...await responsiveImage('/antonio-portrait-2.jpeg', '(max-width: 768px) 90vw, 50vw')} alt="Antonio Marino sitzt lächelnd am Steuer seines Fahrschulautos" loading="lazy" decoding="async" />
+        </figure>
+      </div>
+
+
+      <a href={bookingUrl('fahrstunden')} class="btn btn-primary btn-lg">Probelektion buchen <Arrow /></a>
     </div>
   </section>
 
+  <section class="section learn-section">
+    <div class="container teaching">
+      <div class="intro">
+        <p class="eyebrow">Was du lernst</p>
+        <h2 class="display">Sicher fahren.<br /><em>Ein Leben lang.</em></h2>
+        <p>Vom ersten Anfahren bis zur Prüfung übst du in Situationen, die dir später auf jeder Fahrt begegnen.</p>
+        <a class="story-link" href="/fahrstunden/">So laufen Fahrstunden ab <Arrow /></a>
+      </div>
+      <ol>
+        {learnSkills.map((skill, i) => (
+          <li data-anim="fade-up">
+            <span class="micro">0{i+1}</span>
+            <div><h3>{skill.title}</h3><p>{skill.desc}</p></div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section locations-section" id="treffpunkt">
+    <div class="container">
+      <div class="section-head">
+        <div class="intro">
+          <p class="eyebrow">Standorte & Abholservice</p>
+          <h2 class="display">6 Standorte. <em>27 Orte.</em><br />Eine Fahrschule.</h2>
+          <p>Von Lachen bis Zürich, von Ziegelbrücke bis Rapperswil-Jona. Vereinbare deinen Treffpunkt mit Antonio.</p>
+        </div>
+        <PlaceFinder />
+      </div>
+      <div class="locations-grid">
+        {physicalLocations.map(loc => (
+          <a href={'/fahrschule-' + loc.slug + '/'} class="location" data-anim="fade-up">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22S4 14.7 4 10a8 8 0 1 1 16 0c0 4.7-8 12-8 12Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <h3>{loc.name}</h3>
+              {loc.address.street && <p>{loc.address.street}</p>}
+              <p>{loc.address.zip} {loc.address.city}</p>
+            </div>
+            <Arrow />
+          </a>
+        ))}
+      </div>
+      <a href="/standorte/" class="btn btn-ghost">Alle 27 Standorte ansehen <Arrow /></a>
+    </div>
+  </section>
+
+  <section class="section region">
+    <div class="container">
+      <div class="region-text">
+        <h2>Fahrschule in der Region Lachen, Zürich und Rapperswil-Jona</h2>
+        <div>
+          <p>Bei der Fahrschule Antonio Marino findest du Fahrstunden, Verkehrskundeunterricht und Nothelferkurse in den Kantonen Schwyz, St. Gallen, Glarus und Zürich.</p>
+          <p>Zu den sechs Hauptstandorten in Lachen, Buttikon, Ziegelbrücke, Zürich, Uznach und Rapperswil-Jona kommen über 20 weitere Orte mit Abholservice. Wir holen dich in Lachen SZ, Pfäffikon SZ, Wollerau, Siebnen, Schmerikon, Uznach, Benken, Kaltbrunn, Altendorf, Freienbach, Hurden und Tuggen ab.</p>
+          <p>Im Kanton Zürich fahren wir auch in Dübendorf, Uster, Wetzikon und Rüti, im Glarnerland in Glarus, Niederurnen, Netstal und Mollis.</p>
+        </div>
+      </div>
+        <div class="seo-chips">
+          <a href="/fahrschule-lachen/">Fahrschule Lachen</a>
+          <a href="/fahrschule-zuerich/">Fahrschule Zürich</a>
+          <a href="/fahrschule-rapperswil-jona/">Fahrschule Rapperswil-Jona</a>
+          <a href="/fahrschule-buttikon/">Fahrschule Buttikon</a>
+          <a href="/fahrschule-uznach/">Fahrschule Uznach</a>
+          <a href="/fahrschule-ziegelbruecke/">Fahrschule Ziegelbrücke</a>
+          <a href="/fahrschule-pfaeffikon-sz/">Fahrschule Pfäffikon SZ</a>
+          <a href="/fahrschule-wollerau/">Fahrschule Wollerau</a>
+          <a href="/fahrschule-siebnen/">Fahrschule Siebnen</a>
+          <a href="/fahrschule-glarus/">Fahrschule Glarus</a>
+        </div>
+    </div>
+  </section>
   <CTASection />
   <FAQ items={homeFAQ} title="Häufige Fragen" />
 </BaseLayout>
 
 <style>
-/* ============ FLEET GALLERY ============ */
-.fleet-section { background: var(--c-bg-2); }
-.fleet-gallery {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  gap: 1rem;
-  height: clamp(380px, 44vw, 540px);
-}
-.fleet-shot {
-  position: relative;
-  overflow: hidden;
-  border-radius: var(--r-lg);
-  border: 1px solid var(--c-border);
-  background: var(--c-surface);
-  margin: 0;
-}
-.fleet-shot-lg { grid-row: 1 / span 2; }
-.fleet-shot img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.6s ease;
-}
-.fleet-shot:hover img { transform: scale(1.06); }
-
-/* ============ JOURNEY ============ */
-.journey { padding-block: clamp(4rem, 10vw, 10rem); position: relative; }
-.journey-track { position: relative; max-width: 800px; margin: 0 auto; padding-inline: 24px; }
-.journey-line { position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, transparent, var(--c-red), var(--c-amber), transparent); transform: translateX(-50%); opacity: 0.3; }
-.journey-step { display: flex; gap: 2rem; margin-bottom: 5rem; position: relative; }
-.journey-step:nth-child(even) { flex-direction: row-reverse; }
-.journey-marker { flex-shrink: 0; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: var(--c-bg); border: 2px solid var(--c-red); border-radius: 50%; font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; color: var(--c-red-bright); z-index: 1; position: relative; }
-.journey-step:nth-child(even) .journey-marker { border-color: var(--c-amber); color: var(--c-amber); }
-.journey-content { flex: 1; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-lg); padding: 2rem; }
-.journey-content h3 { font-size: 1.5rem; margin-bottom: 0.75rem; }
-.journey-content p { color: var(--c-text-muted); margin-bottom: 1rem; }
-.journey-link { color: var(--c-amber); font-weight: 700; font-size: 0.9rem; transition: opacity 0.2s; }
-.journey-link:hover { opacity: 0.7; }
-
-/* ============ LEARN ============ */
-.learn-section { background: var(--c-bg-2); }
-.learn-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-.learn-card { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-lg); padding: 2rem; transition: all 0.3s; }
-.learn-card:hover { border-color: var(--c-amber); transform: translateY(-4px); box-shadow: var(--sh-card); }
-.learn-icon { font-size: 2rem; display: block; margin-bottom: 1rem; }
-.learn-card h4 { font-size: 1.1rem; margin-bottom: 0.5rem; }
-.learn-card p { font-size: 0.9rem; color: var(--c-text-muted); }
-
-/* ============ SERVICES ============ */
-.services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
-.service-card { display: block; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-lg); padding: 2rem; transition: all 0.3s; position: relative; overflow: hidden; height: 100%; }
-.service-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at top right, var(--c-red-glow), transparent 60%); opacity: 0; transition: opacity 0.3s; }
-.service-card:hover { border-color: var(--c-red); transform: translateY(-4px); box-shadow: var(--sh-card); }
-.service-card:hover::before { opacity: 0.5; }
-.service-icon { width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: rgba(230, 57, 70, 0.15); border-radius: var(--r-md); color: var(--c-red-bright); margin-bottom: 1.5rem; transition: all 0.3s; }
-.service-card:hover .service-icon { background: var(--c-red); color: white; transform: scale(1.1); }
-.service-card h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
-.service-card p { font-size: 0.9rem; color: var(--c-text-muted); margin-bottom: 1rem; }
-.service-duration { display: inline-block; font-size: 0.75rem; padding: 4px 12px; background: rgba(255,255,255,0.05); border-radius: 99px; color: var(--c-text-dim); }
-
-/* ============ LOCATIONS ============ */
-.locations-section { background: var(--c-bg-2); }
-.locations-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
-.location-card { display: flex; align-items: center; gap: 1rem; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-md); padding: 1.5rem; transition: all 0.3s; }
-.location-card:hover { border-color: var(--c-amber); transform: translateX(4px); }
-.location-pin { font-size: 1.2rem; }
-.location-card h4 { font-size: 1rem; margin-bottom: 2px; }
-.location-card p { font-size: 0.85rem; color: var(--c-text-muted); }
-.loc-zip { color: var(--c-text-dim) !important; font-size: 0.75rem !important; }
-.loc-arrow { margin-left: auto; color: var(--c-amber); opacity: 0; transform: translateX(-10px); transition: all 0.3s; }
-.location-card:hover .loc-arrow { opacity: 1; transform: translateX(0); }
-
-/* ============ LOCAL SEO ============ */
-.local-seo { background: var(--c-bg-2); border-top: 1px solid var(--c-border); }
-.seo-chips { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; max-width: 800px; margin-inline: auto; }
-.seo-chips a { padding: 8px 16px; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 99px; font-size: 0.85rem; color: var(--c-text-muted); transition: all 0.2s; }
-.seo-chips a:hover { background: rgba(255, 182, 39, 0.1); color: var(--c-amber); border-color: var(--c-amber); }
-
-/* ============ RESPONSIVE ============ */
-@media (max-width: 768px) {
-  .journey-step { flex-direction: column !important; gap: 1rem; }
-  .journey-line { left: 30px; }
-  .journey-marker { width: 50px; height: 50px; font-size: 1.2rem; }
-  .learn-grid { grid-template-columns: 1fr; }
-  .services-grid { grid-template-columns: 1fr; }
-  .locations-grid { grid-template-columns: 1fr; }
-}
-@media (max-width: 760px) {
-  .fleet-gallery { grid-template-columns: 1fr; grid-template-rows: none; height: auto; }
-  .fleet-shot { height: 220px; }
-  .fleet-shot-lg { grid-row: auto; height: 280px; }
-}
+  #angebote { scroll-margin-top: -16px; outline: none; }
+  h2.display { font-size: clamp(3rem,6.65vw,102px); }
+  .section-head { display: flex; gap: 2.5rem; align-items: end; justify-content: space-between; margin-bottom: clamp(2rem,5vw,5rem); }
+  .intro > p:not(.eyebrow),.region-text p { color: var(--c-text-muted); font-size: clamp(1rem,1.3vw,1.25rem); letter-spacing: -.018em; max-width: 49ch; }
+  .intro h2 + p,.story-link { margin-top: 1.4rem; }
+  .story-link { display: inline-flex; align-items: center; gap: 1rem; padding-bottom: 5px; font-weight: 600; border-bottom: 1px solid; }
+  .story-link:hover { color: var(--signal); }
+  .service,li,.location { border-top: 1px solid var(--c-border); padding-block: clamp(1.25rem,2.15vw,2.25rem); display: grid; gap: clamp(1.25rem,2.5vw,3rem); }
+  .service { grid-template-columns: 32px minmax(0,1.18fr) 1fr 9.5rem 46px; align-items: center; transition: color .18s; }
+  .service h3, li h3, .location h3 { font-size: clamp(1.25rem,1.85vw,1.75rem); font-weight: 600; line-height: 1.21; }
+  .service p, li p, .location p { font-size: clamp(.93rem,1.1vw,1.05rem); color: var(--c-text-muted); }
+  .service-icon, li span, .location > svg:first-child { color: var(--c-cta); }
+  .service .micro { justify-self: end; letter-spacing: .04em; }
+  .service:last-child, li:last-child { border-bottom: 1px solid var(--c-border); }
+  .direction { width: 46px; height: 46px; display: grid; place-items: center; border: 1px solid var(--c-border); border-radius: 50%; transition: color .2s,background .2s,rotate .2s; }
+  .service:hover,.location:hover { color: var(--c-accent); }
+  .service:hover .direction { color: white; background: var(--signal); rotate: 45deg; }
+  .fleet-section { background: #0a1119; color: white; }
+  .fleet-section .eyebrow { color: white; }
+  .fleet-section .intro p { color: #e0e3e6; max-width: 38ch; }
+  .fleet-gallery { display: grid; grid-template-columns: 1.55fr 1fr; grid-template-rows: 1fr 1fr; gap: 1.2vw; margin-bottom: 2rem; }
+  .fleet-shot { position: relative; overflow: clip; }
+  .fleet-shot:last-child { grid-column: 2; grid-row: 1 / 3; }
+  .fleet-shot img { width: 100%; height: 100%; object-fit: cover; transition: scale .7s var(--ease); }
+  .fleet-shot:hover img { scale: 1.025; }
+  .teaching,.region-text { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 7vw; }
+  .teaching .intro { position: sticky; top: calc(var(--header-h) + 2.5rem); }
+  .teaching h2,.locations-section h2 { font-size: clamp(3rem,5.45vw,84px); }
+  li { grid-template-columns: auto 1fr; }
+  li p,.location h3 + p { margin-top: .52rem; }
+  li span { padding-top: .34rem; }
+  .locations-section { background: var(--c-bg-2); }
+  .locations-section :global(.finder) { width: 40%; }
+  .locations-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 0 3vw; margin-bottom: 1.8rem; }
+  .location { grid-template-columns: 24px 1fr 20px; gap: 1rem; }
+  .region-text h2 { font-size: clamp(1.85rem,3vw,3rem); max-width: 20ch; }
+  .region-text p { font-size: 1rem; max-width: 70ch; }
+  .region-text p + p { margin-top: 1rem; }
+  .seo-chips { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--c-border); display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
+  .seo-chips a { font-size: .94rem; text-decoration: underline; text-underline-offset: 4px; }
+  .seo-chips a:hover { color: var(--c-accent); }
+  @media (max-width:1120px) {
+    .service { grid-template-columns: 32px 1fr 8rem 46px; gap: .55rem 1.75rem; }
+    .service p { grid-column: 2; }
+    .service .micro,.direction,.service-icon { grid-row: 1 / 3; }
+    .direction { grid-column: 4; }
+    .service .micro { grid-column: 3; }
+    .locations-grid { grid-template-columns: repeat(2,1fr); }
+  }
+  @media (max-width:800px) {
+    .section-head { flex-direction: column; align-items: start; gap: 1.35rem; }
+    .locations-section :global(.finder) { width: 100%; }
+    .teaching,.region-text { grid-template-columns: 1fr; gap: 2.4rem; }
+    .teaching .intro { position: static; }
+    h2.display { font-size: clamp(2.75rem,10.2vw,4rem); }
+    .fleet-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 3vw; }
+    .fleet-shot:first-child { grid-column: 1 / 3; }
+    .fleet-shot:last-child { grid-row: auto; }
+    .fleet-shot:nth-child(2) img { object-position: 60% center; }
+    .fleet-shot:not(:first-child) img { aspect-ratio: .8; }
+  }
+  @media (max-width:660px) {
+    .service { grid-template-columns: 1fr 34px; gap: .5rem .8rem; }
+    .service h3 { grid-column: 1 / 3; font-size: clamp(1.12rem,4.7vw,1.5rem); }
+    .service-icon { grid-row: 1; width: 24px; }
+    .service p,.service .micro { grid-column: 1 / 3; grid-row: auto; justify-self: start; }
+    .service .micro { color: var(--c-accent); }
+    .direction { grid-column: 2; grid-row: 1; width: 34px; height: 34px; }
+    .locations-grid { grid-template-columns: 1fr; }
+    .locations-grid,.seo-chips { margin-bottom: .8rem; }
+  }
 </style>
