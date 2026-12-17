@@ -102,7 +102,7 @@ export function mountDrive(root: HTMLElement) {
     const live = intoMap * (1 - Math.max(cockpit, sunrise));
     if (scene && live > 0 && !document.hidden) {
       scene.setProgress(t);
-      scene.setDoorAngle(-1.15 * (1 - smooth((distance - departure + .25) / .37)));
+      scene.setDoorAngle(-Math.PI / 2 * (1 - smooth((distance - departure + .21) / .21)));
       scene.start();
     } else scene?.stop();
     canvas.style.opacity = scene ? String(live) : '0';
@@ -208,8 +208,15 @@ export function mountDrive(root: HTMLElement) {
       readScroll();
       return;
     }
+    // When the viewport height changes, keep the same fraction of the trip.
+    // Never reposition visitors who have already scrolled into the content.
+    const previousStep = step;
+    const top = root.getBoundingClientRect().top;
     step = Math.round(stage.clientHeight * 1.45);
     root.style.setProperty('--travel', step * last + 'px');
+    if (previousStep && previousStep !== step && top < 0 && -top <= previousStep * last) {
+      window.scrollTo({ top: scrollY + top - top * step / previousStep, behavior: 'instant' });
+    }
     scene?.resize();
     readScroll();
     distance = target;

@@ -153,12 +153,22 @@ export function addMap(scene, main, branches, approach) {
   const connector = new THREE.LineCurve3(main.getPointAt(1),branches.car.getPointAt(0));
   scene.add(base(),district(),ribbon(approach,-.065,0,uniforms,0),ribbon(main,0,.6,uniforms,0),ribbon(connector,.6,.62,uniforms,0),
     ribbon(branches.car,.62,1,uniforms,1),ribbon(branches.moto,.62,1,uniforms,-1));
-  const glow = new THREE.PointLight(0xff3814,120,19,2);
+  const glow = new THREE.PointLight(0xff3814,48,16,2);
+  const tangent = new THREE.Vector3();
   scene.add(glow);
   return (t, branch, elapsed, pos) => {
     uniforms.progress.value = t;
     uniforms.time.value = elapsed;
     uniforms.route.value = branch === 'moto' ? -1 : 1;
-    glow.position.set(pos.x, 6, pos.z-3);
+    // Keep the red reflection on the asphalt, below the bus's window line.
+    if (t <= .6) {
+      main.getTangentAt(t/.6, tangent);
+      glow.intensity = 2.5;
+      glow.position.copy(pos).addScaledVector(tangent, -7.65);
+      glow.position.y = .45;
+    } else {
+      glow.intensity = 48;
+      glow.position.set(pos.x, 4, pos.z-3);
+    }
   };
 }

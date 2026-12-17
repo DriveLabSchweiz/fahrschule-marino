@@ -1,14 +1,26 @@
 # Fahrschule Antonio Marino
 
-Am 17. Dezember 2026 auf [fahrschule-marino.ch](https://fahrschule-marino.ch/) veröffentlicht. [Cloudflare-Pages-Version e878ca32](https://e878ca32.fahrschule-marino.pages.dev/) enthält den lokalen Build, die Weiterleitungen, die Header und die bestehende Kontaktfunktion. Der Upload lief direkt über Wrangler. GitHub wurde nicht aktualisiert. Vor einem späteren automatischen Deployment über den Hauptzweig den lokalen Stand mit dem Repository abgleichen.
+Die [Produktionsseite](https://fahrschule-marino.ch/) wird bei einem Push auf `main` über GitHub Actions gebaut, geprüft und auf Cloudflare Pages veröffentlicht. Der [erste direkt veröffentlichte Stand](https://e878ca32.fahrschule-marino.pages.dev/) vom 17. Dezember 2026 ist im Commit `0060ba2` festgehalten. Die folgende Fassung aktualisiert den Bus und die Reihenfolge der Stationen.
 
 ## Fahrt auf der Startseite
 
 Die Startseite verbindet fünf kurze Filme mit einer interaktiven, stilisierten 3D-Stadt. Die 16 Szenen folgen der normalen Scrollposition. «Fahrt starten» führt in etwa 82 Sekunden automatisch bis zum Ziel. Eigenes Scrollen unterbricht die Fahrt. Die Standardroute führt zum Auto. Bei der Abzweigung und über die Umschaltung während der Praxisetappen ist auch die Motorradroute verfügbar. Der Link «Zum Angebot» überspringt die Fahrt. Bei reduzierter Bewegung erscheinen beide Abläufe mit den Standbildern untereinander.
 
-Am Zürichsee wartet ein Bus mit seitlich geöffneter Tür. «Einsteigen» führt zur stehenden 3D-Ansicht. «Losfahren» startet die Fahrt. Durchscrollen und automatisches Abspielen bleiben durchgängig möglich. Die Karte zeigt den VKU an Halt 5 und die Basistheorieprüfung an Halt 6. Die [Kursseite](https://fahrschule-marino.ch/verkehrskundeunterricht/) nennt den 1. Januar 2027 als Stichtag und erklärt die [Übergangsregelung des ASTRA](https://www.astra.admin.ch/de/verkehrsregeln-2027). Die Informationen zur FABER-PIN stammen aus den [SARI-Hinweisen des Kantons Zürich](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/organisation/sicherheitsdirektion/strassenverkehrsamt/fahrlehrer/sari/FAQ%20V%203.0.pdf#page=7).
+Am Zürichsee wartet ein Bus mit seitlich geöffneter Tür. «Einsteigen» führt zur stehenden 3D-Ansicht. «Losfahren» startet die Fahrt. Durchscrollen und automatisches Abspielen bleiben durchgängig möglich. Nach dem Sehtest folgen der VKU an Halt 4, «Theorie lernen» an Halt 5 und die Basistheorieprüfung an Halt 6. Die Position des Lernens beschreibt den vorgeschlagenen Ablauf der Fahrt. Die [Kursseite](https://fahrschule-marino.ch/verkehrskundeunterricht/) nennt den 1. Januar 2027 als Stichtag und erklärt die [Übergangsregelung des ASTRA](https://www.astra.admin.ch/de/verkehrsregeln-2027). Die Informationen zur FABER-PIN stammen aus den [SARI-Hinweisen des Kantons Zürich](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/organisation/sicherheitsdirektion/strassenverkehrsamt/fahrlehrer/sari/FAQ%20V%203.0.pdf#page=7).
 
-Die Karte veranschaulicht die Ausbildung. Sie bildet keine amtliche Prüfungsroute ab. Das Bild der Haltestelle und der Cupra in den Filmszenen sind KI-generiert. Die vorhandene grobe 3D-Datei bleibt archiviert und wird auf der Startseite nicht geladen. Die Originalaufnahmen zeigen Antonio und sein Fahrzeug weiter unten.
+Die Karte veranschaulicht die Ausbildung. Sie bildet keine amtliche Prüfungsroute ab. Das Bild der Haltestelle und der Cupra in den Filmszenen sind KI-generiert. Die bisherigen 3D-Dateien von Bus und Cupra bleiben archiviert. Die Startseite lädt sie nicht. Die Originalaufnahmen zeigen Antonio und sein Fahrzeug weiter unten.
+
+## Vergleich mit dem Linienbus
+
+Für die Form und die Proportionen dienen das [Citaro-Datenblatt von Mercedes-Benz](https://www.mercedes-benz-bus.com/ch/de/models/citaro/facts-citaro.pdf) und der [Fahrzeugplan von Bernmobil](https://www.bernmobil.ch/sites/default/files/2023-07/typenblatt-mercedes-citaro-standard.pdf) als Referenz. Die [Aufnahme eines VBZ-Busses in Altstetten](https://www.bus-bild.de/bild/schweiz~staedte~zurich/224064/vbz---man-lions-city-e.html) zeigt den Blick auf die Einstiegsseite. Es wurden keine fremden Fahrzeugfotos in die Website übernommen.
+
+| Merkmal | Erster Stand | Überarbeitung |
+| --- | --- | --- |
+| Haltestelle | Front links, sehr breite Tür | Front rechts, Einstieg vor der ersten Achse, sichtbarer Querraum mit Haltegriffen und Fahrerabtrennung |
+| 3D-Strecke | Weisser Bus auf der Mittellinie | Blau-weisser Bus an der Haltekante, auf seiner Fahrspur unterwegs |
+| 3D-Modell | Archiviertes GLB | Eigene Three.js-Geometrie in `src/journey/cityBus.js` mit 12,135 m Länge, 2,55 m Breite und 5,90 m Radstand als Vorbild |
+| Tür und Anfahrt | Einzelner Flügel | Zwei nach innen drehende Flügel, die vor dem Anfahren schliessen |
+| Ausbildung | Theorie lernen, VKU, Theorieprüfung | VKU, Theorie lernen, Theorieprüfung |
 
 ## Inventar vor und nach dem Umbau
 

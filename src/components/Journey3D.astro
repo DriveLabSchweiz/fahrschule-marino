@@ -34,12 +34,12 @@ const start: Cue[] = [
   { id: 'sehtest', t: .204, label: '03 / Beim Optiker', title: 'Sehtest',
     copy: 'Ein kurzer Halt beim Optiker. Der Sehtest dauert etwa fünf Minuten und zeigt, ob du zum Fahren eine Sehhilfe brauchst.',
     href: '/kontakt/', cta: 'Fragen zum Sehtest' },
-  { id: 'theorie', t: .30, label: '04 / Vorbereitung', title: 'Theorie lernen',
-    copy: 'Wer hat an der nächsten Kreuzung Vortritt? In der Theorie-App übst du mit dem Fragenkatalog, bis die Verkehrsregeln sitzen.',
-    href: '/kontakt/', cta: 'Beratung anfragen' },
-  { id: 'vku', t: .396, label: '05 / Verkehrskunde', title: 'Dein VKU',
+  { id: 'vku', t: .30, label: '04 / Verkehrskunde', title: 'Dein VKU',
     copy: 'In acht Stunden lernst du in einer kleinen Gruppe, Gefahren früh zu erkennen. Ab 1. Januar 2027 besuchst du den VKU vor der Theorieprüfung.',
     href: '/verkehrskundeunterricht/', cta: 'Zum VKU' },
+  { id: 'theorie', t: .396, label: '05 / Vorbereitung', title: 'Theorie lernen',
+    copy: 'Wer hat an der nächsten Kreuzung Vortritt? Jetzt vertiefst du, was du im VKU gelernt hast, und übst die Prüfungsfragen in der Theorie-App.',
+    href: '/kontakt/', cta: 'Beratung anfragen' },
   { id: 'pruefung-theorie', t: .492, label: '06 / Basistheorie', title: 'Theorieprüfung',
     copy: 'Am Computer löst du die Prüfungsfragen. Geschafft? Mit dem Lernfahrausweis kannst du deine erste Lernfahrt planen.',
     href: '/kontakt/', cta: 'Beratung anfragen' },
@@ -86,7 +86,7 @@ const cues: Cue[] = [...start, ...car.map(c => ({...c, route: 'car' as const})),
 const route = [...start, ...car, ...finish];
 const plates = [
   { name: 'city', film: 'zuerich', src: city, alt: 'Blick über die Lichter Zürichs zum See' },
-  { name: 'bus', cue: 'haltestelle', src: bus, alt: 'Am Zürichsee wartet der Bus mit dem Ziel Führerschein. Die vordere Tür steht offen.' },
+  { name: 'bus', cue: 'haltestelle', src: bus, alt: 'Ein blau-weisser Linienbus mit der Zielanzeige Führerschein wartet am Zürichsee. Die vordere Doppeltür ist offen.' },
   { name: 'tunnel', cue: 'road', film: 'tunnel', src: tunnel, alt: 'Der weisse Cupra Born unter den Lichtern eines Tunnels' },
   { name: 'morning', film: 'pass', src: morning, alt: 'Eine kurvige Passstrasse bei Sonnenaufgang über dem See' },
   { name: 'wheel', film: 'lenkrad', src: wheel, alt: 'Vom Fahrersitz des Cupra aus auf die beleuchtete Strasse' },
@@ -180,7 +180,7 @@ const plates = [
   .plate.lake { opacity: 1; transform-origin: 70% 55%; }
   .plate.city { object-position: center; transform-origin: 53% 56%; }
   .plate.bus {
-    left: auto; width: min(88%, 161svh); object-position: 46% center;
+    left: auto; width: min(99%, 194svh); object-position: 94% center;
     mask-image: linear-gradient(to right, transparent, black 26%);
   }
   .plate.wheel { object-position: 35% center; }
@@ -294,7 +294,7 @@ const plates = [
     }
     .plate.lake { object-position: 86% center; height: min(62%,104vw); }
     .plate.bus {
-      top: auto; bottom: 5%; height: min(56%,119vw); width: 100%; object-position: 61% center;
+      top: auto; bottom: 5%; height: min(56%,119vw); width: 100%; object-position: 93% center;
       mask-image: linear-gradient(transparent,black 17%,black 78%,transparent);
     }
     .plate.tunnel { object-position: 93% center; height: min(60%,95vw); }
@@ -355,6 +355,6 @@ const plates = [
     [data-interactive] .chapter, [data-interactive] .chapter.right, [data-interactive] [data-cue="city"] { top: 52%; translate: 0 -50%; }
     [data-interactive] [data-cue="city"] { translate: -50% -50%; left: 50%; }
     .plate.lake, .plate.wheel, .plate.tunnel, .plate.morning { height: 100%; bottom: 0; mask-image: none; }
-    .plate.bus { height: 100%; bottom: 0; width: min(88%,161svh); object-position: 46% center; mask-image: linear-gradient(to right, transparent, black 26%); }
+    .plate.bus { height: 100%; bottom: 0; width: min(99%,194svh); object-position: 94% center; mask-image: linear-gradient(to right, transparent, black 26%); }
   }
 </style>

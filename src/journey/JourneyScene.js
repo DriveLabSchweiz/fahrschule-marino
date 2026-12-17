@@ -18,6 +18,7 @@
  * Only procedural assets from ./assets/* + palette contract. No textures.
  */
 
+import { tyreRadius } from './cityBus.js';
 import { addMap } from './nightMap.js';
 import * as THREE from 'three';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
@@ -257,8 +258,28 @@ export class JourneyScene {
     // match the overlay cards exactly (see Journey3D.astro).
 
     // 1) START — bus stop with the bus waiting (card #1: "An Bord")
-    this._station(this.mainCurve, 0.02, 'right', 7, () => createBusStop());
-    this._stationMarker(this.mainCurve, 0.02, 'right', 1);
+    // -X is the door side for a vehicle facing +Z. The point on the spline
+    // is the bus centre, so place the stop flag just ahead of its nose.
+    this._station(this.mainCurve, .02, 'left', 6.6, () => {
+      const group = new THREE.Group();
+      // Local X runs along the road, local Z points out to the doors.
+      const platform = new THREE.Mesh(new THREE.BoxGeometry(22, .205, 3.9), matBody(0x59637a));
+      platform.position.set(0, .075, .65);
+      const strip = new THREE.Mesh(new THREE.BoxGeometry(21.9, .012, .16), matBody(0xcad4da));
+      strip.position.set(0, .181, 2.45);
+      const boarding = new THREE.Mesh(new THREE.BoxGeometry(1.5, .01, 1.5), matBody(0xedce69));
+      boarding.position.set(-4.91, .179, 1.5);
+      const shelter = createBusStop();
+      shelter.position.set(9, .18, -.3);
+      const fill = new THREE.PointLight(0xffefd5, 86, 17, 2);
+      fill.position.set(-.5, 6.3, -.6);
+      group.add(platform, strip, boarding, shelter, fill);
+      return group;
+    });
+    const first = this._stationMarker(this.mainCurve, .02, 'left', 1);
+    first.position.addScaledVector(this.mainCurve.getTangentAt(.02), 7.6);
+    first.position.y = .18;
+    first.scale.setScalar(.69);
 
     // 2) NOTHELFERKURS — first-aid school on the left  (card #2)
     this._station(this.mainCurve, 0.18, 'left', 12, () => createNothelferSchool());
@@ -268,12 +289,13 @@ export class JourneyScene {
     this._station(this.mainCurve, 0.34, 'right', 11, () => createOptician());
     this._stationMarker(this.mainCurve, 0.34, 'right', 3);
 
-    // 4) THEORIE LERNEN — giant quiz phone on the left kerb  (card #4)
-    this._phoneStation = this._station(this.mainCurve, 0.50, 'left', 7, () => createPhoneProp());
+    // 4) VKU — schoolhouse
+    this._station(this.mainCurve, 0.50, 'left', 12, () => createVku());
     this._stationMarker(this.mainCurve, 0.50, 'left', 4);
 
-    // 5) VKU — Verkehrskunde before the theory exam
-    this._station(this.mainCurve, 0.66, 'right', 12, () => createVku());
+    // 5) THEORIE LERNEN — quiz phone
+    this._phoneStation = this._station(this.mainCurve, 0.66, 'right', 10, () => createPhoneProp());
+    this._phoneStation.scale.setScalar(1.5);
     this._stationMarker(this.mainCurve, 0.66, 'right', 5);
 
     // 6) THEORIEPRÜFUNG — Strassenverkehrsamt before the fork
@@ -291,6 +313,8 @@ export class JourneyScene {
 
     // --- vehicles ---------------------------------------------------------
     this.bus = createBus();
+    this._frontLeaf = this.bus.getObjectByName(NAMES.busDoor);
+    this._rearLeaf = this.bus.getObjectByName('bus-door-rear-leaf');
     scene.add(this.bus);
 
     // The car route uses a driver eye point on the spline.
@@ -312,8 +336,7 @@ export class JourneyScene {
 
     // ~4 genuinely-lit posts near key stations (the rest rely on emissive
     // lamp heads + the brighter hemisphere fill).
-    this._addLitStreetlight(this.mainCurve, 0.02, 'left');   // start / bus stop
-    this._addLitStreetlight(this.mainCurve, 0.50, 'right');  // theorie
+    this._addLitStreetlight(this.mainCurve, 0.50, 'right');  // VKU
     this._addLitStreetlight(this.mainCurve, 0.82, 'right');  // theory exam
     this._addLitStreetlight(this.branchCurve.car, 0.35, 'left'); // branch
 
@@ -415,14 +438,7 @@ export class JourneyScene {
   }
 
   _swapInModels() {
-    // Hero bus — keep it the hero reference and re-place at current progress.
-    this._swapModel('bus.glb', this.bus, (glb) => {
-      this.bus = glb;
-      // During the cinematic intro the bus pose is driven per-frame by the
-      // boardingIntro timeline; only self-place when the intro isn't running.
-      if (!this._introActive) this.setProgress(this._t);
-    });
-
+    // The detailed bus is already assembled. Only buildings use GLB swaps.
     // Station buildings — swap in place, keep the buildingGroups slot pointing
     // at the new group so tickBuildings keeps animating it (harmless no-op if
     // the GLB lacks the named animatable parts).
@@ -543,7 +559,7 @@ export class JourneyScene {
     const tan = curve.getTangentAt(u);
     const lateral = new THREE.Vector3().crossVectors(tan, new THREE.Vector3(0, 1, 0)).normalize();
     const sign = side === 'left' ? 1 : -1;
-    const pos = p.clone().addScaledVector(lateral, sign * 4.4); // just off the kerb
+    const pos = p.clone().addScaledVector(lateral, sign * (branch || number === 1 ? 4.4 : 5.35));
     const g = this._buildMarker(number, branch);
     g.position.copy(pos);
     // global-t at which the hero physically reaches this marker
@@ -599,6 +615,7 @@ export class JourneyScene {
   _dressCurve(curve, length, spacing) {
     const n = Math.max(2, Math.floor(length / spacing));
     for (let i = 0; i <= n; i++) {
+      if (curve === this.mainCurve && i === 0) continue;
       const u = i / n;
       const p = curve.getPointAt(u);
       const tan = curve.getTangentAt(u);
@@ -707,10 +724,15 @@ export class JourneyScene {
   _placeOnCurve(obj, curve, u, lookAhead = 0.01) {
     u = clamp01(u);
     const p = curve.getPointAt(u);
+    const dir = curve.getTangentAt(clamp01(u + lookAhead * .5));
+    if (obj === this.bus) {
+      // Move away from the platform into the right traffic lane.
+      const offset = lerp(2.57, 1.72, THREE.MathUtils.smoothstep(u, .02, .105));
+      p.x -= offset * dir.z;
+      p.z += offset * dir.x;
+    }
     obj.position.copy(p);
-    const ahead = curve.getPointAt(clamp01(u + lookAhead));
-    const dir = ahead.clone().sub(p);
-    if (dir.lengthSq() > 1e-6) obj.rotation.y = Math.atan2(dir.x, dir.z);
+    obj.rotation.y = Math.atan2(dir.x, dir.z);
     return p;
   }
 
@@ -718,6 +740,7 @@ export class JourneyScene {
   // Public: progress mapping over the whole journey
   // ---------------------------------------------------------------------
   setProgress(t) {
+    const previous = this._t;
     this._t = clamp01(t);
     const t01 = this._t;
 
@@ -742,12 +765,13 @@ export class JourneyScene {
     // Follow the bus out of the stop, then lift up to reveal the route.
     const lift = THREE.MathUtils.smoothstep(t01, .012, .093);
     const portrait = this.camera.aspect < 1;
-    const angle = lerp(-.18, .55 * Math.sin(t01 * 11 - .7), lift);
-    const height = lerp(portrait ? 29 : 18, 54 + 10 * Math.cos(t01 * 19) + 40 * Math.exp(-t01 * 33), lift);
-    const radius = lerp(portrait ? 22 : 17, 35 + 13 * Math.sin(t01 * 15), lift);
+    const angle = lerp(portrait ? -.63 : -1.02, .55 * Math.sin(t01 * 11 - .7), lift);
+    const height = lerp(portrait ? 18 : 7.65, 54 + 10 * Math.cos(t01 * 19) + 40 * Math.exp(-t01 * 33), lift);
+    const radius = lerp(portrait ? 24 : 15.3, 35 + 13 * Math.sin(t01 * 15), lift);
     this._camPosTarget.set(heroPos.x + radius*Math.sin(angle), height, heroPos.z - radius*Math.cos(angle));
     this._camLookTarget.copy(heroPos);
-    this._camLookTarget.z += lerp(2, 6, lift);
+    this._camLookTarget.y += 1.32 * (1 - lift);
+    this._camLookTarget.z += 6 * lift;
 
     // --- traffic light: red until the approach, green near the fork ------
     this._updateTrafficLight(t01);
@@ -755,8 +779,8 @@ export class JourneyScene {
     // --- wheel spin from travel distance ---------------------------------
     const dist = heroPos.distanceTo(this._lastHero);
     this._lastHero.copy(heroPos);
-    // wheel radius ~0.4 m; convert travelled distance to rotation
-    this._wheelSpin -= dist / 0.4;
+    // Scroll back to rewind the wheels with the vehicle.
+    this._wheelSpin += Math.sign(t01 - previous) * dist / (hero === this.bus ? tyreRadius : .4);
     this._spinWheels(hero);
   }
 
@@ -832,23 +856,15 @@ export class JourneyScene {
 
   /** Roll the bus wheels by a travelled distance (metres). */
   rollBusWheels(dist) {
-    this._wheelSpin -= dist / 0.4;   // wheel radius ~0.4 m
+    this._wheelSpin += dist / tyreRadius;
     this._spinWheels(this.bus);
   }
 
-  /**
-   * Open the passenger door to `angle` radians about its vertical hinge.
-   * Works for the GLB bus and the procedural fallback (both expose 'bus-door'
-   * with the panel extending rearward from the hinge, so a negative angle
-   * swings it outward toward the kerb/camera). Returns the door for a11y/refs.
-   */
+  /** Both halves of the front door fold into the recess, away from the kerb. */
   setDoorAngle(angle) {
-    if (!this.bus) return null;
-    const door = this.bus.getObjectByName(NAMES.busDoor);
-    if (!door) return null;
-    if (door.userData._doorBase === undefined) door.userData._doorBase = door.rotation.y;
-    door.rotation.y = door.userData._doorBase + angle;
-    return door;
+    this._frontLeaf.rotation.y = angle;
+    this._rearLeaf.rotation.y = -angle;
+    return this._frontLeaf;
   }
 
   /** World position of the passenger door (for the dolly target). */
@@ -1043,8 +1059,8 @@ export class JourneyScene {
       { id: 'start', t: 0.012 },
       { id: 'nothelfer', t: 0.108 },
       { id: 'sehtest', t: 0.204 },
-      { id: 'theorie', t: 0.30 },
-      { id: 'vku', t: 0.396 },
+      { id: 'vku', t: 0.30 },
+      { id: 'theorie', t: 0.396 },
       { id: 'pruefung-theorie', t: 0.492 },
       { id: 'fork', t: T_FORK },
       { id: 'branch-1', t: 0.74 },
